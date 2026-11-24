@@ -5,7 +5,7 @@ Status: runnable planner example; tasks are illustrative identities, not impleme
 From the repository root after syncing the environment:
 
 ```sh
-python -m uv run cairn plan examples/planning/workflow.json
+uv run cairn plan examples/planning/workflow.json
 ```
 
 Expected order: normalize, evaluate. Expected digest: `6ff6cff36326a35a24ff818e63ad4d307df9295a3cafe6b9df809b2f03d62282`.

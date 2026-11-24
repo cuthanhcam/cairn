@@ -4,7 +4,7 @@
 
 Cairn is a computational workflow framework being designed for developers and research engineers who need inspectable local batch runs, immutable artifacts, and evidence-based evaluation of changes.
 
-**Status: initial Python planning implementation, 2026-11-24.** An installable local package validates static DAGs and exports frozen plans. Task execution, persistence, evaluation, and comparison remain proposed. No stable public API or published package exists.
+**Status: initial Python planning implementation, 2026-11-24.** An installable local package validates static DAGs, exports frozen plans, and provides local artifact/SQLite adapters with TaskContext IO. Task execution, evaluation, and comparison remain proposed. No stable public API or published package exists.
 
 ## Why Cairn
 
@@ -51,17 +51,17 @@ Resume, retries, caching, and parallelism follow the first working journey. Remo
 | docs/templates/ | Reusable ADR and experiment structures |
 | ops/scripts/ | Portable repository checks |
 
-Implemented source lives in src/cairn/domain/, src/cairn/planning/, and src/cairn/cli/, with unit/integration tests and a runnable planning example. See the [layout](docs/development/repository-layout.md).
+Implemented source lives in src/cairn/domain/, src/cairn/planning/, src/cairn/cli/, src/cairn/storage/, and src/cairn/runtime/, with unit/integration tests and a runnable planning example. See the [layout](docs/development/repository-layout.md) and [storage demonstration](examples/storage/README.md).
 
 ## Check and contribute
 
-Development uses managed Python 3.15.2; system Python 3.12 can bootstrap uv. See [setup](docs/development/setup.md) for installation. After installing uv, run:
+Development uses Python 3.15.2 and standalone uv, independent of the default Python interpreter. See [setup](docs/development/setup.md) for installation. After installing uv, run:
 
 ```sh
-python -m uv sync --locked
-python -m uv run cairn plan examples/planning/workflow.json
-python -m uv run pytest
-python -m uv run python ops/scripts/check_docs.py
+uv sync --locked
+uv run cairn plan examples/planning/workflow.json
+uv run pytest
+uv run python ops/scripts/check_docs.py
 git diff --check
 ```
 

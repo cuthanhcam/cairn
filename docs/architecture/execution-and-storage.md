@@ -1,10 +1,10 @@
 # Execution, storage, reuse, and provenance
 
-Status: proposed contracts across v0.1/v0.2. Reviewed: 2026-11-24. [Scope](../product/scope.md) owns delivery boundaries.
+Status: local artifact/metadata adapters implemented; executor and v0.2 behaviors remain proposed. Reviewed: 2026-11-24. [Scope](../product/scope.md) owns delivery boundaries.
 
 ## Local storage
 
-Proposed project data root: `.cairn/`, containing `metadata.sqlite`, `artifacts/sha256/<digest>`, `runs/<run_id>/manifest.json`, and `staging/<attempt_id>/`. Store-generated paths prevent user filenames from determining physical paths. Only the coordinator writes SQLite.
+Target project data root: `.cairn/`, containing `metadata.sqlite`, `artifacts/sha256/<digest>`, `runs/<run_id>/manifest.json`, and `staging/<attempt_id>/`. Store-generated paths prevent user filenames from determining physical paths. Only the coordinator writes SQLite. The current adapter persists plans in SQLite; separate runs/<run_id>/manifest.json files and executor integration are not implemented. See the [API guide](../development/local-storage.md).
 
 Initial tables: runs, task_runs, attempts, artifacts, artifact_links. Add cache_entries in M2. Dataset/evaluation manifests are versioned JSON artifacts; specialized indexes follow demonstrated queries. Version migrations and never silently perform destructive downgrades.
 
@@ -23,7 +23,7 @@ sequenceDiagram
     C->>C: Release dependents after commit
 ```
 
-Publish using atomic rename on the same filesystem after validation. A crash before publication leaves staging. A crash after publication but before metadata commit leaves an orphan, not a successful task. Metadata must never reference unpublished bytes. Verify an existing digest path before deduplicating.
+The implemented adapter publishes by atomic hard-link creation on the same local filesystem after validation, then removes staging. This refines the earlier rename proposal; see [ADR-0003](decisions/0003-local-storage.md). A crash before publication leaves staging. A crash after publication but before metadata commit leaves an orphan, not a successful task. Metadata must never reference unpublished bytes. Verify an existing digest path before deduplicating.
 
 SQLite transactions do not include artifact files. Rename alone is not a power-loss durability guarantee. File/directory flushing, database settings, filesystem semantics, and OS failures need verification before such a claim. [SQLite's atomic commit discussion](https://www.sqlite.org/atomiccommit.html) informs the assumptions; this two-store protocol is Cairn's design.
 

@@ -31,9 +31,9 @@ jobs:
       - name: Sync locked development environment
         run: python -m uv sync --locked --python ${{ matrix.python }}
       - name: Lint
-        run: python -m uv run --no-sync --python ${{ matrix.python }} ruff check src tests
+        run: python -m uv run --no-sync --python ${{ matrix.python }} ruff check src tests examples
       - name: Format
-        run: python -m uv run --no-sync --python ${{ matrix.python }} ruff format --check src tests
+        run: python -m uv run --no-sync --python ${{ matrix.python }} ruff format --check src tests examples
       - name: Type check
         run: python -m uv run --no-sync --python ${{ matrix.python }} mypy
       - name: Test installed package

@@ -11,7 +11,7 @@ A working baseline permits discovery; it does not imply recorded maintainer appr
 | PD-03 | First workload | Working baseline: synthetic JSON transform and exact-match evaluation | Hand-calculated fixture and M1 journey |
 | PD-04 | Architecture | Proposed: Python, sequential local coordinator, SQLite/files | M0 compatibility spike and ADR-0001 review |
 | PD-05 | Differentiation | Hypothesis: connected graph, provenance, and comparison reduce reconstruction | Same journey against scripts and an existing tool |
-| PD-06 | Task IO | Open: TaskContext, schemas, canonical numeric encoding | Fixtures before executor implementation |
+| PD-06 | Task IO | Partial baseline: TaskContext byte IO, ArtifactRef and safe-integer canonical encoding implemented; worker serialization/typed IO remain open | Fixtures before executor implementation |
 | PD-07 | Distribution identity | Open: package/import name and branding availability | Research before publication |
 | PD-08 | License | Open; no license grant selected | Maintainer decision and dependency/upstream review before public code release |
 | PD-09 | Python/dependencies | Implemented development baseline: Python 3.15.2, 3.12 compatibility, uv/Hatchling/pytest/Ruff/mypy; stdlib runtime | [ADR-0002](../architecture/decisions/0002-python-project-foundation.md); Windows/Linux checks pass on 3.12 and 3.15.2 |
