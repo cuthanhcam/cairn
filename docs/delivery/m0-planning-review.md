@@ -1,6 +1,6 @@
 # M0 planning foundation review
 
-Date: 2026-11-24. Status: locally verified implementation slice; full M0 remains in progress.
+Date: 2026-11-24. Status: locally and CI-verified implementation slice; full M0 remains in progress.
 
 ## Delivered
 
@@ -23,3 +23,5 @@ B-03/04/05 are in progress rather than complete. TaskContext, ArtifactRef serial
 No task execution, SQLite persistence, artifact publication, evaluation runtime, run comparison, resume, retry, cache or cancellation exists yet. A plan digest is neither a run ID nor a sufficient cache key. Only integers are supported for numeric values in initial schema 1.
 
 Product differentiation, public naming and licensing remain unresolved. See [ADR-0002](../architecture/decisions/0002-python-project-foundation.md) for the implementation baseline and [backlog](backlog.md) for subsequent work. Hosted matrix evidence is separate from local checks and must be reviewed before promotion.
+
+Hosted evidence for implementation commit 5b5629c: [Python matrix](https://github.com/cuthanhcam/cairn/actions/runs/45422434880) passed all four Windows/Linux and Python 3.12/3.15.2 combinations; [documentation matrix](https://github.com/cuthanhcam/cairn/actions/runs/45422434640) also passed. Each Python matrix job ran all 30 tests, lint, formatting, type checking, build and archive-boundary checks. This validates planning and packaging, not an execution runtime.
