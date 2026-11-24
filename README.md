@@ -55,13 +55,13 @@ Implemented source lives in src/cairn/domain/, src/cairn/planning/, and src/cair
 
 ## Check and contribute
 
-Development uses managed Python 3.15.2; system Python 3.12 can bootstrap uv. See [setup](docs/development/setup.md) for installation. After installing uv, run:
+Development uses Python 3.15.2 and standalone uv, independent of the default Python interpreter. See [setup](docs/development/setup.md) for installation. After installing uv, run:
 
 ```sh
-python -m uv sync --locked
-python -m uv run cairn plan examples/planning/workflow.json
-python -m uv run pytest
-python -m uv run python ops/scripts/check_docs.py
+uv sync --locked
+uv run cairn plan examples/planning/workflow.json
+uv run pytest
+uv run python ops/scripts/check_docs.py
 git diff --check
 ```
 

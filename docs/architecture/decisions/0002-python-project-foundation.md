@@ -31,3 +31,5 @@ The CLI supports plan only; stdout reports digest/order and optional output cont
 30 tests pass locally on Windows under Python 3.15.2 and 3.12.0. Tests include invalid graphs, changed identity, mutation isolation, malformed JSON and identical golden bytes across independent processes/hash seeds. Ruff, mypy and local build pass. Hosted results must be inspected separately.
 
 [PyPA src-layout guidance](https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/) explains import/packaging isolation. [uv project structure](https://docs.astral.sh/uv/concepts/projects/layout/) informs environment/lockfile management. These sources support tooling choices, not runtime correctness claims.
+
+Environment follow-up: the maintainer switched the machine default to Python 3.15.2. Use standalone uv installed independently of Python and invoke `uv run`; the earlier Python 3.12 pip/module bootstrap is historical. The project pin and 3.12 compatibility checks are unchanged. See the current setup guide for installation and troubleshooting.

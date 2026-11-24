@@ -4,29 +4,39 @@ Status: runnable planning foundation, reviewed 2026-11-24. Task execution is not
 
 ## Python and environment
 
-Keep existing Python installations for other repositories. Cairn pins managed CPython 3.15.2 in .python-version; the initial package remains compatible with 3.12. Install uv using the existing interpreter, then create the isolated project environment:
+Cairn pins CPython 3.15.2 in .python-version and retains package compatibility with 3.12. Install standalone uv rather than attaching it to a particular Python installation. In PowerShell:
 
-```sh
-python -m pip install --user uv==0.13.9
-python -m uv python install 3.15.2
-python -m uv sync --locked
-python -m uv run python --version
-python -m uv run cairn plan examples/planning/workflow.json
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://astral.sh/uv/0.13.9/install.ps1 | iex"
 ```
 
-Expected interpreter: Python 3.15.2. Bare python may still resolve to the machine's 3.12; use uv run or select .venv in the editor for Cairn. Installing managed Python side by side upgrades this project's environment without replacing system Python or modifying other projects. No application dependencies are installed globally.
+Reopen the terminal if the installer adds a new PATH entry. For other platforms see the [official installation guide](https://docs.astral.sh/uv/getting-started/installation/).
+
+From the repository root:
+
+```sh
+uv --version
+uv python install 3.15.2
+uv sync --locked
+uv run python --version
+uv run cairn plan examples/planning/workflow.json
+```
+
+Expected project interpreter: Python 3.15.2. Standalone uv is available regardless of which interpreter bare python selects. Select .venv in the editor for Cairn. The machine default can also be 3.15.2; keeping 3.12 globally is optional.
+
+If `python -m uv` reports No module named uv after changing default Python, use `uv` directly. Python modules belong to specific interpreters, whereas the standalone uv executable is independent. uv-managed Python may reject pip installation as externally managed; do not override that protection to install uv. Check `Get-Command uv` in PowerShell or `where uv` in Command Prompt; the standalone Windows installer normally uses the user's .local/bin directory.
 
 The planning example validates without importing/executing tasks. See [example](../../examples/planning/README.md) and [ADR-0002](../architecture/decisions/0002-python-project-foundation.md).
 
 ## Verify and build
 
 ```sh
-python -m uv run ruff check src tests
-python -m uv run ruff format --check src tests
-python -m uv run mypy
-python -m uv run pytest
-python -m uv run python ops/scripts/check_docs.py
-python -m uv build
+uv run ruff check src tests
+uv run ruff format --check src tests
+uv run mypy
+uv run pytest
+uv run python ops/scripts/check_docs.py
+uv build
 python ops/scripts/check_distributions.py
 git diff --check
 ```
