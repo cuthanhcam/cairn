@@ -1,0 +1,193 @@
+{
+  "reviewed": "2026-11-24",
+  "checkouts": [
+    {
+      "name": "aiida-core",
+      "url": "https://github.com/aiidateam/aiida-core",
+      "commit": "31c1dcf5936359c7eaaebaeb335dabe141dfb40e",
+      "shallow": true,
+      "license_observed": "MIT",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "clearml",
+      "url": "https://github.com/clearml/clearml",
+      "commit": "0c79cb5d337d457b7f50d61975553381a93f767c",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "clearml-agent",
+      "url": "https://github.com/clearml/clearml-agent",
+      "commit": "d18b69536f63cab7970030bcaf6267abe306c976",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "dagster",
+      "url": "https://github.com/dagster-io/dagster",
+      "commit": "be4184924fec7b61de19a828cae73427d33d0187",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "python_modules/dagster/README.md"
+    },
+    {
+      "name": "dask",
+      "url": "https://github.com/dask/dask",
+      "commit": "f0f988391de852b81743d12ace8905aef03308ed",
+      "shallow": true,
+      "license_observed": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "readme": "README.rst"
+    },
+    {
+      "name": "dvc",
+      "url": "https://github.com/iterative/dvc",
+      "commit": "b59add99ee667f2b352cc1be337619f965fe3fea",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.rst"
+    },
+    {
+      "name": "flyte",
+      "url": "https://github.com/flyteorg/flyte",
+      "commit": "1b8f525ac0cc909e40a23d4ecddc871ac52574f6",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "kedro",
+      "url": "https://github.com/kedro-org/kedro",
+      "commit": "7e081b5ae85d0916ff913cb72e3714b42e6dbf7b",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "kedro-viz",
+      "url": "https://github.com/kedro-org/kedro-viz",
+      "commit": "de9803392596c479a02fb675b0ba7a4b28243f18",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "COPYING.txt",
+        "LICENSE.md"
+      ],
+      "readme": "package/README.md"
+    },
+    {
+      "name": "metaflow",
+      "url": "https://github.com/Netflix/metaflow",
+      "commit": "2551e21c02f6666270a585a0d7fcbc21b8c20bce",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "commit": "9156702d1636d4553ecd5b0b998176f2ac0852db",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "nextflow",
+      "url": "https://github.com/nextflow-io/nextflow",
+      "commit": "273c22a94a420f7743a609e8a50facfd2c53a712",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "COPYING"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "orcapod",
+      "url": "https://github.com/nauticalab/orcapod",
+      "commit": "4da90a2e4622fd9935285af8136ae2f7da8336f0",
+      "shallow": false,
+      "license_observed": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "parsl",
+      "url": "https://github.com/Parsl/parsl",
+      "commit": "ef8ff58a2dabbe3049b0d8be1efa3909df5cdfd6",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.rst"
+    },
+    {
+      "name": "prefect",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "commit": "97915452decd5b53b038cdf0e429109343370f9d",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "redun",
+      "url": "https://github.com/insitro/redun",
+      "commit": "da7833a755a8ddf37f7b5175086d0306513df619",
+      "shallow": true,
+      "license_observed": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "readme": "README.md"
+    },
+    {
+      "name": "snakemake",
+      "url": "https://github.com/snakemake/snakemake",
+      "commit": "d8528b75c79433cb166713d3c3329513bff208b1",
+      "shallow": true,
+      "license_observed": "MIT",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "readme": "README.md"
+    }
+  ]
+}

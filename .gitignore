@@ -1,0 +1,49 @@
+# Local references and scratch material, at any depth
+ref/
+temp/
+
+# Generated Cairn run state and diagnostics
+.cairn/
+/artifacts/
+/logs/
+*.log
+
+# Python environments, caches, packaging, tests
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+/build/
+/dist/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vs/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets; safe examples remain trackable
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Keep lockfiles, schemas, migrations, deliberate fixtures, and shared settings.
