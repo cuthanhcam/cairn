@@ -1,6 +1,6 @@
 # Working in Cairn
 
-Read README.md and docs/product/decisions.md before changing direction. This repository is documentation-first; do not imply proposed runtime behavior exists.
+Read README.md and docs/product/decisions.md before changing direction. The initial planner is implemented; do not imply the execution/evaluation runtime exists.
 
 Follow GIT_GUIDELINES.md. Main is the default reviewed branch; develop is the pilot/integration branch. Start named topic branches from synchronized develop, keep them updated with develop, and promote develop to main by GitHub PR. Respond in Vietnamese in this conversation unless the user changes preference; repository content stays English.
 
@@ -12,3 +12,4 @@ Follow GIT_GUIDELINES.md. Main is the default reviewed branch; develop is the pi
 - Use UTF-8, LF, final newlines, relative Markdown links, and fenced Mermaid diagrams.
 - Run python ops/scripts/check_docs.py and git diff --check for maintained documentation changes.
 - Introduce services, extra languages, or domain dependencies only for a scoped, evidenced need.
+- Use the src layout, keep domain/planning independent of CLI and future storage/execution, and create modules only with concrete responsibilities. Pin development Python in .python-version and tooling in uv.lock. Run Ruff, mypy, pytest, build and distribution-boundary checks for Python changes; see docs/development/setup.md.

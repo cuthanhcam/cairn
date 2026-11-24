@@ -14,7 +14,7 @@ A working baseline permits discovery; it does not imply recorded maintainer appr
 | PD-06 | Task IO | Open: TaskContext, schemas, canonical numeric encoding | Fixtures before executor implementation |
 | PD-07 | Distribution identity | Open: package/import name and branding availability | Research before publication |
 | PD-08 | License | Open; no license grant selected | Maintainer decision and dependency/upstream review before public code release |
-| PD-09 | Python/dependencies | Open; uv, Typer, Pydantic, pytest, Ruff, type checker are candidates | Supported-version and Windows/Linux packaging spike in M0 |
+| PD-09 | Python/dependencies | Implemented development baseline: Python 3.15.2, 3.12 compatibility, uv/Hatchling/pytest/Ruff/mypy; stdlib runtime | [ADR-0002](../architecture/decisions/0002-python-project-foundation.md); Windows/Linux checks pass on 3.12 and 3.15.2 |
 | PD-10 | Remote product | Deferred; .NET control plane is one option | Shared-run demand, ownership, auth, leases, retention, and costs before M4 |
 | PD-11 | Rust | Deferred optimization | Profiled bottleneck, baseline/target, packaging cost |
 | PD-12 | Commercial model | Open; framework/research project first | Validated buyer and willingness to pay |
