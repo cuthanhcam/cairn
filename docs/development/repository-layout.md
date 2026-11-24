@@ -1,10 +1,10 @@
 # Repository layout
 
-Status: domain/planning/CLI source and tests implemented; execution/storage/evaluation directories remain proposed. Reviewed: 2026-11-24.
+Status: domain/planning/CLI/storage and TaskContext implemented; executor/coordinator/evaluation remain proposed. Reviewed: 2026-11-24.
 
 The repository root is Cairn, with one canonical `docs/` tree and one `ops/` automation root. Topic responsibilities are listed in the [documentation index](../README.md).
 
-Implemented: src/cairn/domain/, planning/, cli/; tests/unit/, integration/, fixtures/; examples/planning/. Root pyproject.toml owns build/tool configuration, uv.lock owns resolved dependencies, and .python-version pins development Python. The src layout prevents tests accidentally importing uninstalled root packages.
+Implemented: src/cairn/domain/, planning/, cli/, storage/, runtime/context.py; tests/unit/, integration/, fixtures/; examples/planning/ and storage/. Root pyproject.toml owns build/tool configuration, uv.lock owns resolved dependencies, and .python-version pins development Python. The src layout prevents tests accidentally importing uninstalled root packages.
 
 Target layout, creating remaining directories only with meaningful implementation files:
 

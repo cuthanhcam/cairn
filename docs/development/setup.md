@@ -31,8 +31,8 @@ The planning example validates without importing/executing tasks. See [example](
 ## Verify and build
 
 ```sh
-uv run ruff check src tests
-uv run ruff format --check src tests
+uv run ruff check src tests examples
+uv run ruff format --check src tests examples
 uv run mypy
 uv run pytest
 uv run python ops/scripts/check_docs.py

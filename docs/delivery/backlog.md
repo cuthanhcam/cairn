@@ -1,6 +1,6 @@
 # Canonical backlog
 
-Status: initial planner implementation underway; execution/evaluation runtime not delivered. Owner: cuthanhcam. Reviewed: 2026-11-24.
+Status: initial planner implementation underway; local storage adapters implemented; execution/evaluation runtime not delivered. Owner: cuthanhcam. Reviewed: 2026-11-24.
 
 | ID | Priority / phase | Work and completion evidence | Depends on |
 | --- | --- | --- | --- |
@@ -22,6 +22,6 @@ Status: initial planner implementation underway; execution/evaluation runtime no
 | B-16 | P2 M3 | Retrieval fixture, parameter matrix, benchmark protocol/raw evidence | M2 gate |
 | B-17 | Conditional | Validate remote demand and operating model before implementation | PD-10 |
 
-Progress on 2026-11-24: B-03 is In progress (Python/tooling implemented and locally checked; review remains open); B-04 is In progress (frozen plan and binding contracts implemented, TaskContext/artifact IO pending); B-05 is In progress (scaffold, graph validation, tests and CI added; Windows/Linux hosted matrix passed; see the [planning review](m0-planning-review.md)). Other items remain Open. The maintainer authorized beginning implementation while product discovery continues.
+Progress on 2026-11-24: B-03 is In progress (Python/tooling implemented and locally checked; review remains open); B-04 is In progress (frozen plan and binding contracts implemented, TaskContext/artifact byte IO implemented, worker serialization and typed IO pending); B-05 is In progress (scaffold, graph validation, tests and CI added; Windows/Linux hosted matrix passed; see the [planning review](m0-planning-review.md)). B-06 and B-07 have an implemented local adapter baseline (schema v1, transactions, staging/publication/integrity); executor integration and process-crash recovery evidence are still pending. B-08 onward remain Open. See the [local storage guide](../development/local-storage.md). The maintainer authorized beginning implementation while product discovery continues.
 
 Use the [discovery protocol](../research/product-discovery.md) for B-01. Start implementation at B-03/B-04 after discovery review, rather than building a remote platform. Update status and evidence here; other pages describe outcomes rather than competing task lists.
