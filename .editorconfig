@@ -10,3 +10,7 @@ indent_size = 4
 
 [*.{json,yml,yaml}]
 indent_size = 2
+
+[*.canonical]
+insert_final_newline = false
+trim_trailing_whitespace = false

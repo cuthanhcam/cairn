@@ -24,7 +24,10 @@ def test_plan_matches_golden_across_processes(tmp_path: Path) -> None:
         )
         outputs.append(output.read_bytes())
         assert json.loads(result.stdout)["node_order"] == ["normalize", "evaluate"]
-    assert outputs[0] == outputs[1] == (ROOT / "tests/fixtures/plan-v1.json").read_bytes()
+    assert outputs[0] == outputs[1] == (ROOT / "tests/fixtures/plan-v1.canonical").read_bytes()
+    assert json.loads(outputs[0]) == json.loads(
+        (ROOT / "tests/fixtures/plan-v1.json").read_text(encoding="utf-8")
+    )
 
 
 def test_bad_definition_does_not_write_output(tmp_path: Path) -> None:
