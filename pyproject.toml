@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cairn-workflow"
+version = "0.0.1"
+description = "Local computational workflow planning and evidence contracts"
+readme = "README.md"
+requires-python = ">=3.12,<3.16"
+dependencies = []
+classifiers = ["Development Status :: 2 - Pre-Alpha", "Private :: Do Not Upload"]
+
+[project.scripts]
+cairn = "cairn.cli.main:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1", "mypy>=1.18,<2"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cairn"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src", "/tests", "/examples", "/docs", "/ops",
+  "/README.md", "/CONTRIBUTING.md", "/pyproject.toml", "/uv.lock", "/.python-version",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib -ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/cairn"]
+
+[tool.uv]
+required-version = ">=0.13.9,<0.14"

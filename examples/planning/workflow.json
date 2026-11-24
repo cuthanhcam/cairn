@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "normalize-demo",
+  "inputs": {"source": [1, 2, 3]},
+  "nodes": [
+    {
+      "id": "normalize",
+      "task": "demo.tasks:normalize",
+      "version": "1",
+      "inputs": {"source": {"name": "source", "node": null}},
+      "outputs": ["result"]
+    },
+    {
+      "id": "evaluate",
+      "task": "demo.tasks:evaluate",
+      "version": "1",
+      "inputs": {"candidate": {"name": "result", "node": "normalize"}},
+      "outputs": ["report"]
+    }
+  ]
+}

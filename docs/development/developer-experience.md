@@ -1,11 +1,13 @@
 # Proposed developer experience
 
-Status: non-runnable API sketch. Reviewed: 2026-11-24.
+Status: planning CLI implemented; runtime API below remains a non-runnable sketch. Reviewed: 2026-11-24.
+
+The current command is `cairn plan <definition.json> [--output <path>]`; see the [runnable example](../../examples/planning/README.md).
 
 The intended loop is declare, validate, run, inspect, compare. Declaration builds a graph without executing user functions. MVP considers top-level importable functions only; TaskContext/artifact IO is PD-06 and must be resolved in M0.
 
 ```python
-# Illustrative only: no cairn package exists yet.
+# Illustrative future API: these runtime symbols do not exist yet.
 from cairn import Workflow, task, LocalRunner
 
 @task(version="1", cache=False)

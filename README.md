@@ -4,7 +4,7 @@
 
 Cairn is a computational workflow framework being designed for developers and research engineers who need inspectable local batch runs, immutable artifacts, and evidence-based evaluation of changes.
 
-**Status: foundation and product discovery, 2026-11-24.** This repository contains design documentation and repository checks. No runtime, installable package, or stable API exists yet. Runtime capabilities described here are targets.
+**Status: initial Python planning implementation, 2026-11-24.** An installable local package validates static DAGs and exports frozen plans. Task execution, persistence, evaluation, and comparison remain proposed. No stable public API or published package exists.
 
 ## Why Cairn
 
@@ -51,14 +51,17 @@ Resume, retries, caching, and parallelism follow the first working journey. Remo
 | docs/templates/ | Reusable ADR and experiment structures |
 | ops/scripts/ | Portable repository checks |
 
-Source and example directories will be created with meaningful implementation files. See the [layout](docs/development/repository-layout.md).
+Implemented source lives in src/cairn/domain/, src/cairn/planning/, and src/cairn/cli/, with unit/integration tests and a runnable planning example. See the [layout](docs/development/repository-layout.md).
 
 ## Check and contribute
 
-With Git and Python 3.12+ installed, run:
+Development uses managed Python 3.15.2; system Python 3.12 can bootstrap uv. See [setup](docs/development/setup.md) for installation. After installing uv, run:
 
 ```sh
-python ops/scripts/check_docs.py
+python -m uv sync --locked
+python -m uv run cairn plan examples/planning/workflow.json
+python -m uv run pytest
+python -m uv run python ops/scripts/check_docs.py
 git diff --check
 ```
 
