@@ -80,6 +80,11 @@ def read_index(root: Path, settings: dict) -> Index:
         result.errors.extend(errors)
         if errors:
             continue
+        publication = metadata.get("publication", {})
+        published = publication.get("published_on")
+        updated = publication.get("updated_on")
+        if published and updated and updated < published:
+            result.errors.append(f"{label}: publication.updated_on precedes published_on")
         key = (metadata["kind"], metadata["id"], metadata["lang"])
         if key in result.entries:
             previous = relative(root, result.entries[key].path)

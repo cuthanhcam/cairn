@@ -4,6 +4,7 @@ id: "01.01"
 title: Trực giác đại số tuyến tính
 lang: vi
 status: ready
+description: Suy dẫn phép chiếu trực giao, triển khai bằng Python và kiểm tra ý nghĩa hình học của phần dư.
 ---
 
 # Trực giác đại số tuyến tính

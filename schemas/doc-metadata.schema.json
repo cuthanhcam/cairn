@@ -140,6 +140,10 @@
     "publication": {
       "type": "object",
       "additionalProperties": false,
+      "dependentRequired": {
+        "cover": ["cover_alt"],
+        "cover_alt": ["cover"]
+      },
       "properties": {
         "slug": {
           "type": "string",
@@ -169,6 +173,16 @@
           "pattern": "^https?://"
         },
         "cover": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "cover_alt": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "subtitle": {
           "type": "string",
           "minLength": 1,
           "pattern": "\\S"

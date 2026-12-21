@@ -78,3 +78,26 @@ def inspect(body: str) -> MarkdownInfo:
 
 def reading_time(word_count: int, words_per_minute: int) -> int:
     return max(1, math.ceil(word_count / words_per_minute))
+
+
+def article_body(body: str) -> str:
+    """Remove explicitly marked repository navigation from a published edition."""
+    lines = body.splitlines(keepends=True)
+    opening = None
+    remove = set()
+    for token in MARKDOWN.parse(body):
+        if token.type != "html_block" or token.map is None:
+            continue
+        marker = token.content.strip()
+        if marker == "<!-- cairn:repo-only -->":
+            if opening is not None:
+                raise ValueError("repository-only blocks cannot be nested")
+            opening = token.map[0]
+        elif marker == "<!-- /cairn:repo-only -->":
+            if opening is None:
+                raise ValueError("repository-only block has no opening marker")
+            remove.update(range(opening, token.map[1]))
+            opening = None
+    if opening is not None:
+        raise ValueError("repository-only block has no closing marker")
+    return "".join(line for number, line in enumerate(lines) if number not in remove)

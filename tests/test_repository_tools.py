@@ -172,3 +172,40 @@ def test_current_repo_index_uses_bilingual_roadmap():
     assert index.errors == []
     assert ("roadmap", "cairn-roadmap", "en") in index.entries
     assert ("roadmap", "cairn-roadmap", "vi") in index.entries
+
+
+def test_publication_metadata_maps_localized_subtitle_and_accessible_cover(tmp_path):
+    validator = schema(ROOT, "doc-metadata")
+    publication = {
+        "subtitle": "Follow a worked example",
+        "slug": "matrix-example",
+        "cover": "diagram.png",
+        "cover_alt": "Rows and columns connected by arrows",
+    }
+    edition = doc(tmp_path / "vectors.md", publication=publication)
+    assert validator.is_valid(edition.metadata)
+    assert not validator.is_valid(doc(edition.path, publication={"cover": "plot.png"}).metadata)
+    assert not validator.is_valid(doc(edition.path, publication={"cover_alt": "A plot"}).metadata)
+    policy = load_yaml((ROOT / "configs/export.articles.yaml").read_text(encoding="utf-8"))
+    mapped = export_metadata(policy, edition, edition)
+    assert {key: mapped[key] for key in publication} == publication
+    _, errors = collect_assets(tmp_path, [edition], {".png"})
+    assert errors
+    cover = tmp_path / "diagram.png"
+    cover.touch()
+    assert collect_assets(tmp_path, [edition], {".png"}) == ({cover}, [])
+
+
+def test_publication_cannot_be_updated_before_first_publication(tmp_path):
+    (tmp_path / "schemas").mkdir()
+    schema_path = "schemas/doc-metadata.schema.json"
+    (tmp_path / schema_path).write_bytes((ROOT / schema_path).read_bytes())
+    settings = {"markdown": {"root_files": ["example.md"], "roots": [], "indexed_files": []}}
+    settings |= {"languages": ["en", "vi"], "paths": {"domains": "domains"}}
+    (tmp_path / "example.md").write_text(
+        "---\nkind: article\nid: example\ntitle: Example\nlang: en\nstatus: draft\n"
+        "publication:\n  published_on: '2026-12-20'\n  updated_on: '2026-12-19'\n"
+        "---\n\n# Example\n",
+        encoding="utf-8",
+    )
+    assert any("updated_on precedes" in error for error in read_index(tmp_path, settings).errors)

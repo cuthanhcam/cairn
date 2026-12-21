@@ -4,6 +4,7 @@ id: "00.01"
 title: Development environment
 lang: en
 status: ready
+description: Verify Git, uv, and the selected Python interpreter, then record a reproducible smoke check.
 domain_id: "00"
 target_depth: L3
 prerequisites: []

@@ -4,6 +4,7 @@ id: "01.01"
 title: Linear algebra intuition
 lang: en
 status: ready
+description: Derive an orthogonal projection, implement it in Python, and check the geometry of the residual.
 domain_id: "01"
 target_depth: L3
 prerequisites:

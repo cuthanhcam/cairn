@@ -4,6 +4,7 @@ id: "00.01"
 title: Môi trường phát triển
 lang: vi
 status: ready
+description: Xác minh Git, uv và trình thông dịch Python rồi ghi lại một phép kiểm tra có thể tái lập.
 ---
 
 # Môi trường phát triển

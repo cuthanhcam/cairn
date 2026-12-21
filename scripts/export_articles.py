@@ -7,9 +7,10 @@ import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 
 from tools.frontmatter import Document, dump_yaml, load_yaml
-from tools.markdown_utils import inspect, reading_time
+from tools.markdown_utils import article_body, inspect, reading_time
 from tools.paths import ROOT, config, local_link, relative, resolve_path
 from tools.repository import Index, link_errors, read_index, relationship_errors
 
@@ -29,6 +30,11 @@ def eligible_editions(index: Index, required_status: str) -> list[Document]:
     return sorted(selected, key=lambda document: document.path)
 
 
+def publication_slug(metadata: dict) -> str:
+    fallback = f"{metadata['kind']}-{metadata['id'].replace('.', '-')}"
+    return metadata.get("publication", {}).get("slug", fallback)
+
+
 def export_metadata(settings: dict, primary: Document, edition: Document) -> dict:
     # Localized publishing data belongs to the chosen edition.
     data = {"tags": primary.metadata.get("tags", []), **edition.metadata}
@@ -36,7 +42,7 @@ def export_metadata(settings: dict, primary: Document, edition: Document) -> dic
         **data,
         **{f"publication.{key}": value for key, value in data.get("publication", {}).items()},
     }
-    flattened.setdefault("publication.slug", f"{data['kind']}-{data['id'].replace('.', '-')}")
+    flattened["publication.slug"] = publication_slug(data)
     mapped = {
         destination: flattened[source]
         for source, destination in settings["fields"].items()
@@ -54,18 +60,21 @@ def collect_assets(
     assets = set()
     errors = []
     for document in articles:
-        links = inspect(document.body).links
+        links = [(link, False) for link in inspect(document.body).links]
         if cover := document.metadata.get("publication", {}).get("cover"):
-            links.append(cover)
-        for link in links:
+            links.append((cover, True))
+        for link, is_cover in links:
             try:
                 if link.startswith("/") and not link.startswith("//"):
                     raise ValueError("use a relative link in exportable Markdown")
                 target = local_link(root, document.path, link)
                 if target is None:
+                    uri = urlsplit(link)
+                    if is_cover and (uri.scheme not in {"http", "https"} or not uri.netloc):
+                        raise ValueError("cover must be a local image or an HTTP(S) URL")
                     continue
                 path, _ = target
-                if path in documents:
+                if path in documents and not is_cover:
                     continue
                 if not path.is_file() or path.suffix.lower() not in suffixes:
                     raise ValueError(
@@ -107,6 +116,8 @@ def write_bundle(
             manifest.append(
                 {
                     **{key: document.metadata[key] for key in ("kind", "id", "lang")},
+                    "translation_key": f"{document.metadata['kind']}:{document.metadata['id']}",
+                    "slug": publication_slug(document.metadata),
                     "source": source,
                     "destination": source,
                 }
@@ -135,7 +146,12 @@ def main() -> int:
     adapter = load_yaml((ROOT / "configs/export.articles.yaml").read_text(encoding="utf-8"))
     index = read_index(ROOT, settings)
     errors = [*index.errors, *relationship_errors(ROOT, settings, index), *link_errors(ROOT, index)]
-    selected = eligible_editions(index, settings["publication"]["required_status"])
+    selected = []
+    for doc in eligible_editions(index, settings["publication"]["required_status"]):
+        try:
+            selected.append(Document(doc.path, doc.metadata, article_body(doc.body)))
+        except ValueError as error:
+            errors.append(f"{relative(ROOT, doc.path)}: {error}")
     assets, asset_errors = collect_assets(
         ROOT, selected, set(settings["publication"]["asset_suffixes"])
     )
@@ -146,7 +162,7 @@ def main() -> int:
         meta = doc.metadata
         primary = index.entries[(meta["kind"], meta["id"], "en")]
         mapped = export_metadata(adapter, primary, doc)
-        route = (meta["lang"], mapped[adapter["fields"]["publication.slug"]])
+        route = (meta["lang"], publication_slug(meta))
         if route in routes:
             errors.append(f"{relative(ROOT, doc.path)}: duplicate export slug {route}")
         routes.add(route)

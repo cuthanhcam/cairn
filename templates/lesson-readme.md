@@ -4,6 +4,7 @@ id: "01.01"
 title: Vectors and projections
 lang: en
 status: draft
+description: Derive a projection and verify that its residual is orthogonal to the chosen direction.
 domain_id: "01"
 target_depth: L3
 prerequisites: []
