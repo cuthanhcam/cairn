@@ -40,3 +40,5 @@ Expect Git to identify this checkout, Python to report `3.15.x`, and the final c
 ## Completion evidence
 
 Record the repository root, Python and uv versions, smoke-check command, result, and exit code. Explain why two checkouts can use the same dependency versions even if the Python patch release differs. Predict the result of `hypot(5, 12)` before changing and rerunning the check.
+
+Continue to [01.01 Linear algebra intuition](../../01-math-foundations/01-linear-algebra-intuition/README.md) after verifying the setup.

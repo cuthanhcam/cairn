@@ -10,10 +10,11 @@ status: draft
 
 [Tiếng Việt](01-core-foundations-and-ml.vi.md)
 
-Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkpoint criteria.
+Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkpoint criteria. Begin with these available lessons:
 
-1. Verify the Python and Git environment using domain 00.
-2. Study core mathematics and statistics in domain 01. Practice data checks from domain 20 alongside.
-3. Use domain 02 to implement and evaluate regression and classification baselines.
+1. [00.01 Development environment](../domains/00-setup-and-tooling/01-dev-environment/README.md). Verify Git, uv, and the project's Python interpreter. Use NumPy when a lab requires it.
+2. [01.01 Linear algebra intuition](../domains/01-math-foundations/01-linear-algebra-intuition/README.md). Derive projection, implement it, and check the residual.
+
+Next, continue with `01.02 Vectors, matrices, and operations` as the mathematics block grows. The path will also draw on domain 20 for small data checks and domain 02 for regression and classification baselines.
 
 The first checkpoint combines a correct derivation, a tested implementation, and an evaluation on held-out data with an explanation of uncertainty.

@@ -36,3 +36,5 @@ Git cần trả về đúng thư mục gốc, Python báo `3.15.x`, và lệnh c
 ## Bằng chứng hoàn thành
 
 Ghi lại thư mục gốc, phiên bản Python và uv, lệnh kiểm tra, kết quả và mã thoát. Giải thích vì sao hai bản checkout vẫn có thể dùng cùng phiên bản thư viện dù bản vá Python khác nhau. Dự đoán `hypot(5, 12)` trước khi đổi đầu vào và chạy lại.
+
+Sau khi xác minh môi trường, sang [01.01 Trực giác đại số tuyến tính](../../01-math-foundations/01-linear-algebra-intuition/README.vi.md).
