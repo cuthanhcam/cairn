@@ -1,0 +1,24 @@
+name: Check Cairn structure
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9
+        with:
+          version: "0.13.9"
+          enable-cache: false
+      - run: uv sync --locked --no-dev
+      - run: uv run --locked --no-dev python -m scripts.validate_repo --structure-only
+      - run: uv run --locked --no-dev python -m scripts.sync_roadmap --check

@@ -1,0 +1,53 @@
+languages: [en, vi]
+depths: [L1, L2, L3, L4, L5]
+paths:
+  domains: domains
+  ledger: progress/ledger.yaml
+  ledger_output: progress/ledger.md
+  domain_index: roadmap/master-domains.md
+  export_root: temp/articles
+markdown:
+  roots: [docs, domains, learning-paths, roadmap, progress, projects, research, articles, assets]
+  root_files: [README.md, ROADMAP.md, ROADMAP.vi.md, instruction.md]
+  indexed_files:
+    - ROADMAP.md
+    - ROADMAP.vi.md
+    - docs/learning-overview.md
+    - docs/learning-overview.vi.md
+    - docs/repository-structure.md
+publication:
+  required_status: ready
+  asset_suffixes: [.png, .jpg, .jpeg, .gif, .webp, .svg]
+knowledge_areas:
+  foundations:
+    "00": setup-and-tooling
+    "01": math-foundations
+    "20": data-science-analytics-and-bi
+  data-and-model-development:
+    "02": ml-fundamentals
+    "03": deep-learning-core
+    "04": computer-vision
+    "05": nlp-foundations-to-advanced
+    "06": speech-and-audio
+    "09": reinforcement-learning
+    "21": data-engineering
+  generative-and-intelligent-systems:
+    "07": transformers-deep-dive
+    "08": generative-ai
+    "10": llms-from-scratch
+    "11": llm-engineering
+    "12": multimodal-ai
+    "13": tools-and-protocols
+    "14": agent-engineering
+    "15": autonomous-systems
+    "16": multi-agent-and-swarms
+    "22": decision-engineering
+  ai-systems-and-production-engineering:
+    "17": infrastructure-and-production
+    "18": ethics-safety-alignment
+    "23": ai-compute-and-inference-optimization
+    "24": ml-engineering-and-ops
+    "25": ai-evaluation-and-observability
+  research-and-integration:
+    "19": capstone-projects
+    "26": research-methodology-and-experimentation

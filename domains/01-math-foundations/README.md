@@ -1,0 +1,20 @@
+---
+kind: domain
+id: "01"
+title: Mathematical foundations
+lang: en
+status: draft
+knowledge_area: foundations
+---
+
+# Mathematical foundations
+
+[Tiếng Việt](README.vi.md)
+
+Develop the mathematics needed to explain, implement, and evaluate machine learning methods. The planned scope includes linear algebra, calculus, probability, statistics, optimization, and numerical methods. See the [learning overview](../../docs/learning-overview.md#01-mathematical-foundations) for the map.
+
+| ID | Lesson | Outcome |
+| --- | --- | --- |
+| 01.01 | [Linear algebra intuition](01-linear-algebra-intuition/README.md) | Derive and implement a projection, verify the residual, and interpret a matrix–vector transformation. |
+
+Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md). For the first mathematical checkpoint, show a derivation, a numerical check, and an interpretation of the result.

@@ -1,0 +1,26 @@
+[project]
+name = "cairn-repository-tools"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jsonschema>=4.23,<5",
+    "markdown-it-py>=4,<5",
+    "ruamel.yaml>=0.18,<0.20",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.11,<1",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["refs", "temp", "domains"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

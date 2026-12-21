@@ -1,0 +1,33 @@
+name: Validate Cairn docs
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.15"]
+    env:
+      UV_PYTHON: ${{ matrix.python }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9
+        with:
+          version: "0.13.9"
+          enable-cache: false
+      - run: uv sync --locked
+      - run: uv run --locked python -m scripts.validate_repo
+      - run: uv run --locked python -m scripts.build_ledger --check
+      - run: uv run --locked python -m scripts.export_articles
+      - run: uv run --locked ruff check scripts tools tests
+      - run: uv run --locked ruff format --check scripts tools tests
+      - run: uv run --locked python -m pytest

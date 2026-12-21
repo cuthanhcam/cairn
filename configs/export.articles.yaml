@@ -1,0 +1,14 @@
+# Keys on the left are Cairn fields. Values are destination frontmatter keys.
+fields:
+  title: title
+  description: description
+  lang: lang
+  tags: tags
+  publication.slug: slug
+  publication.authors: authors
+  publication.published_on: published_on
+  publication.updated_on: updated_on
+  publication.canonical_url: canonical_url
+  publication.cover: cover
+reading_time_field: reading_time
+words_per_minute: 220

@@ -1,11 +1,13 @@
-# Local materials and scratch work
+# Local materials, scratch work, and generated site data
 refs/
 ref/
 temp/
 tmp/
+site/data.js
 
-# Python environments and generated files
+# Python environments, caches, and builds
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -13,14 +15,82 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
-/build/
-/dist/
+build/
+dist/
+*.whl
 
-# Local credentials and editor state
+# ML / AI weights, caches, and experiment logs
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.tflite
+.cache/
+huggingface/
+wandb/
+mlruns/
+runs/
+lightning_logs/
+*.tfevents.*
+
+# Datasets and heavy local artifacts (keep small fixtures explicitly if needed)
+data/
+datasets/
+*.parquet
+*.arrow
+*.hdf5
+*.h5
+*.zarr/
+*.bag
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Web / Docs build outputs (if applicable)
+node_modules/
+.pnpm-store/
+.next/
+.nuxt/
+.output/
+.astro/
+out/
+.docusaurus/
+.vitepress/cache/
+*.tsbuildinfo
+
+# Secrets, keys, and local configs
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credentials*.json
+*secrets*.json
+*.token
+
+# Editors and OS metadata
 .DS_Store
 Thumbs.db
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# Logs and archives
+*.log
+*.tmp
+*.bak
+*.orig
+*.7z
+*.zip
+!fixtures/*.zip
