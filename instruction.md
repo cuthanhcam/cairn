@@ -263,6 +263,19 @@ Use clear, structured, and technically precise documentation.
 
 Prefer English for repository documentation, technical artifacts, source code, identifiers, and formal research notes.
 
+Provide a Vietnamese counterpart by default for core learning content, including the
+roadmap, learning overview, domain and lesson entry points, and main lesson explanations.
+Use English as the default for project instructions, rules, conventions, and operational
+documentation. Translate supporting material when it helps the learner use the core lesson.
+
+Use `<name>.md` for English and `<name>.vi.md` for Vietnamese, such as
+`learning-overview.md` and `learning-overview.vi.md`. In folders that name documents by
+language, use `en.md` and `vi.md`. When a translation exists, link both versions near the top
+and keep their structure, identifiers, examples, and facts aligned.
+
+Keep external curriculum research and lesson-to-reference mappings in local `refs/`.
+Place citations or attribution that belong to a shared document in the relevant prose.
+
 Use Vietnamese for conversational explanations unless the user requests another language.
 
 Preserve established English technical terminology where translation would reduce precision.

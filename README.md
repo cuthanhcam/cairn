@@ -1,31 +1,33 @@
 # Cairn
 
-A structured learning journey from mathematical foundations to production-grade AI systems.
+A personal AI learning and research project, from mathematical foundations to production-grade systems. The first path focuses on mathematics, statistics, and classical machine learning.
 
-This repository documents my journey of learning Artificial Intelligence from the ground up, combining theoretical foundations, hands-on experiments, software engineering practices, and real-world system development.
+## Start here
 
-## Initialization
+- **Roadmap** ([English](ROADMAP.md) · [Tiếng Việt](ROADMAP.vi.md)) maps the first learning path, entry dependencies, and parallel branches.
+- **Learning overview** ([English](docs/learning-overview.md) · [Tiếng Việt](docs/learning-overview.vi.md)) details the proposed 27-domain scope, lesson blocks, and labs.
+- **First learning path** ([English](learning-paths/01-core-foundations-and-ml.md) · [Tiếng Việt](learning-paths/01-core-foundations-and-ml.vi.md)) defines the starting work and its evidence.
+- The [progress ledger](progress/ledger.md) records demonstrated learning with links to evidence.
 
-Cairn is preparing the workspace and the criteria for starting curriculum design.
-See the [initialization plan](docs/initialization.md) and the
-[project instructions](instruction.md).
+See the [project instructions](instruction.md) for learning principles and the
+[initialization plan](docs/initialization.md) for readiness decisions.
 
-## Learning Scope
+## Repository tools
 
-- **Mathematical Foundations:** Linear Algebra, Calculus, Probability, Statistics, and Optimization.
-- **Data Science & Machine Learning:** Data Analysis, Classical ML, Feature Engineering, and Model Evaluation.
-- **Deep Learning:** Neural Networks, PyTorch, Computer Vision, and Natural Language Processing.
-- **LLM Engineering:** Transformers, Embeddings, Fine-tuning, RAG, and Agentic Systems.
-- **Data Engineering:** Data Pipelines, Distributed Processing, Storage, and Orchestration.
-- **AI Engineering:** Model Serving, Inference Optimization, Evaluation, and AI System Architecture.
-- **MLOps & Infrastructure:** Experiment Tracking, CI/CD, Monitoring, Deployment, and Cloud Infrastructure.
+Run from the repository root with uv. The project selects Python 3.15 by default and
+checks the tooling on 3.12 and 3.15. Individual labs can select a Python version based
+on their own dependencies.
 
-## Learning Philosophy
+```shell
+uv sync --locked
+uv run --locked python -m scripts.validate_repo
+uv run --locked python -m scripts.sync_roadmap --check
+uv run --locked python -m scripts.build_ledger --check
+uv run --locked python -m scripts.export_articles
+```
 
-- Start from first principles and build a solid theoretical foundation.
-- Understand the mathematics and mechanisms behind AI models.
-- Learn by implementing, experimenting, and evaluating.
-- Apply software engineering principles to AI systems.
-- Progress from individual models to reliable, production-ready systems.
+The export command previews a local Markdown bundle. Use `--write` from a committed,
+clean checkout when preparing a bundle. Make shortcuts are available when GNU Make is installed.
 
-> From mathematical foundations to intelligent systems.
+See the [repository structure](docs/repository-structure.md), [document conventions](docs/conventions.md),
+and [tooling architecture](docs/architecture.md) for authoring and automation.
