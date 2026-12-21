@@ -15,5 +15,6 @@ Xây nền toán để giải thích, triển khai và đánh giá các phương
 | ID | Bài học | Kết quả cần đạt |
 | --- | --- | --- |
 | 01.01 | [Trực giác đại số tuyến tính](01-linear-algebra-intuition/README.vi.md) | Suy dẫn và triển khai phép chiếu, kiểm tra phần dư và diễn giải phép biến đổi ma trận–vector. |
+| 01.02 | [Vector, ma trận và các phép toán](02-vectors-matrices-operations/README.vi.md) | Dự đoán kích thước và triển khai lớp dense xử lý batch với broadcasting bias. |
 
 Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md). Ở checkpoint toán đầu tiên, hãy trình bày phép suy dẫn, phép kiểm tra số và cách diễn giải kết quả.

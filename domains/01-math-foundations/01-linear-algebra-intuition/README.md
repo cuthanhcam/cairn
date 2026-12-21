@@ -49,4 +49,4 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 3. Predict what happens if `--onto 2 1` becomes `--onto -4 -2`. Explain why rescaling a nonzero direction leaves the projected vector unchanged.
 4. Use the matrix example to explain how one row produces one weighted sum. Record the command, observed output, and your explanation.
 
-The next planned lesson is `01.02 Vectors, matrices, and operations`.
+Continue with [01.02 Vectors, matrices, and operations](../02-vectors-matrices-operations/README.md).

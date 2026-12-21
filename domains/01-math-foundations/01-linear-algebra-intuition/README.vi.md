@@ -43,4 +43,4 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 3. Dự đoán điều gì xảy ra nếu đổi `--onto 2 1` thành `--onto -4 -2`. Giải thích vì sao đổi độ lớn hoặc dấu của một vector hướng khác không vẫn cho cùng vector chiếu.
 4. Dựa vào ví dụ ma trận để giải thích cách mỗi hàng tạo ra một tổng có trọng số. Ghi lại lệnh, kết quả quan sát và lời giải thích.
 
-Bài kế tiếp dự kiến là `01.02 Vector, ma trận và các phép toán`.
+Tiếp tục với [01.02 Vector, ma trận và các phép toán](../02-vectors-matrices-operations/README.vi.md).

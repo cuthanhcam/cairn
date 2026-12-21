@@ -9,7 +9,7 @@ from scripts.export_articles import collect_assets, eligible_editions, export_me
 from scripts.sync_roadmap import check_maps
 from tools.frontmatter import Document, load_yaml, read_document, roundtrip_yaml
 from tools.graph import cycles
-from tools.markdown_utils import inspect
+from tools.markdown_utils import article_body, inspect
 from tools.paths import ROOT, config, domain_registry, local_link, resolve_path
 from tools.repository import (
     Index,
@@ -209,3 +209,16 @@ def test_publication_cannot_be_updated_before_first_publication(tmp_path):
         encoding="utf-8",
     )
     assert any("updated_on precedes" in error for error in read_index(tmp_path, settings).errors)
+
+
+def test_repo_only_navigation_is_removed_and_article_can_export():
+    lesson = ROOT / "domains/01-math-foundations/02-vectors-matrices-operations/docs"
+    editions = [read_document(lesson / name) for name in ("en.md", "vi.md")]
+    exported = [Document(doc.path, doc.metadata, article_body(doc.body)) for doc in editions]
+    for document in exported:
+        assert "cairn:repo-only" not in document.body
+        assert "dense" in document.body
+        assert inspect(document.body).links == []
+    assert collect_assets(ROOT, exported, {".png"}) == (set(), [])
+    with pytest.raises(ValueError, match="closing marker"):
+        article_body("<!-- cairn:repo-only -->\n\nUnclosed block\n")
