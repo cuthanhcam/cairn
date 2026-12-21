@@ -31,3 +31,13 @@ clean checkout when preparing a bundle. Make shortcuts are available when GNU Ma
 
 See the [repository structure](docs/repository-structure.md), [document conventions](docs/conventions.md),
 and [tooling architecture](docs/architecture.md) for authoring and automation.
+
+## Agent skills
+
+Open Cairn as the Codex workspace and choose a repository skill.
+
+| Skill | Use it to |
+| --- | --- |
+| [`cairn-learn`](.agents/skills/cairn-learn/SKILL.md) | Start or resume a study session and work through one capability. |
+| [`cairn-check-understanding`](.agents/skills/cairn-check-understanding/SKILL.md) | Check reasoning, implementation, or evaluation evidence against L1–L5. |
+| [`cairn-author-lesson`](.agents/skills/cairn-author-lesson/SKILL.md) | Draft or update a lesson with bilingual entry points, runnable evidence, and stable metadata. |
