@@ -4,6 +4,7 @@ id: "01.01"
 title: Linear algebra intuition
 lang: en
 status: ready
+description: Derive an orthogonal projection, implement it in Python, and check the geometry of the residual.
 domain_id: "01"
 target_depth: L3
 prerequisites:
@@ -41,6 +42,10 @@ For an independent library comparison, use an isolated run with the NumPy versio
 uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-foundations/01-linear-algebra-intuition/code/compare_numpy.py
 ```
 
+## Reference output
+
+After predicting the results, compare them with the [projection reference checks](outputs/projection-reference.md).
+
 ## Completion evidence
 
 1. Derive the coefficient from the orthogonality of the residual. Explain why a zero direction has no usable coefficient.
@@ -48,4 +53,4 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 3. Predict what happens if `--onto 2 1` becomes `--onto -4 -2`. Explain why rescaling a nonzero direction leaves the projected vector unchanged.
 4. Use the matrix example to explain how one row produces one weighted sum. Record the command, observed output, and your explanation.
 
-The next planned lesson is `01.02 Vectors, matrices, and operations`.
+Continue with [01.02 Vectors, matrices, and operations](../02-vectors-matrices-operations/README.md).

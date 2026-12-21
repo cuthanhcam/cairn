@@ -5,10 +5,12 @@ fields:
   lang: lang
   tags: tags
   publication.slug: slug
+  publication.subtitle: subtitle
   publication.authors: authors
   publication.published_on: published_on
   publication.updated_on: updated_on
   publication.canonical_url: canonical_url
   publication.cover: cover
+  publication.cover_alt: cover_alt
 reading_time_field: reading_time
 words_per_minute: 220

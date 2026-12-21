@@ -4,6 +4,7 @@ id: "00.01"
 title: Môi trường phát triển
 lang: vi
 status: ready
+description: Xác minh Git, uv và trình thông dịch Python rồi ghi lại một phép kiểm tra có thể tái lập.
 ---
 
 # Môi trường phát triển
@@ -32,6 +33,10 @@ uv run --locked python -c "import sys; from math import hypot; assert sys.prefix
 Git cần trả về đúng thư mục gốc, Python báo `3.15.x`, và lệnh cuối in `Environment check passed`. Trong PowerShell, chạy `$LASTEXITCODE` ngay sau lệnh cuối để kiểm tra mã thoát `0`. Trong shell POSIX, dùng `echo $?`.
 
 `.python-version` chọn dòng Python mặc định của repo. `uv.lock` lưu các phiên bản thư viện đã được giải quyết. `uv sync --locked` dựng môi trường từ lockfile và báo lỗi nếu tệp khóa cần đổi. Hãy kiểm tra thư mục hiện tại và đọc thông báo lỗi trước khi sửa cấu hình.
+
+## Sản phẩm tham khảo
+
+Dùng [checklist kiểm tra môi trường](outputs/environment-checklist.md) khi làm việc với bản checkout mới hoặc đổi trình thông dịch Python.
 
 ## Bằng chứng hoàn thành
 

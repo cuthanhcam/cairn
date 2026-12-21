@@ -15,6 +15,10 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 1. [00.01 Development environment](../domains/00-setup-and-tooling/01-dev-environment/README.md). Verify Git, uv, and the project's Python interpreter. Use NumPy when a lab requires it.
 2. [01.01 Linear algebra intuition](../domains/01-math-foundations/01-linear-algebra-intuition/README.md). Derive projection, implement it, and check the residual.
 
-Next, continue with `01.02 Vectors, matrices, and operations` as the mathematics block grows. The path will also draw on domain 20 for small data checks and domain 02 for regression and classification baselines.
+3. [01.02 Vectors, matrices, and operations](../domains/01-math-foundations/02-vectors-matrices-operations/README.md). Predict shapes and verify one dense layer across a batch.
+
+4. [01.03 Matrix transformations](../domains/01-math-foundations/03-matrix-transformations/README.md). Predict transformed points, verify the order, and connect determinants to area.
+
+Next is `01.04 Calculus for ML`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
 
 The first checkpoint combines a correct derivation, a tested implementation, and an evaluation on held-out data with an explanation of uncertainty.

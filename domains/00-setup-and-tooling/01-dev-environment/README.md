@@ -4,6 +4,7 @@ id: "00.01"
 title: Development environment
 lang: en
 status: ready
+description: Verify Git, uv, and the selected Python interpreter, then record a reproducible smoke check.
 domain_id: "00"
 target_depth: L3
 prerequisites: []
@@ -36,6 +37,10 @@ uv run --locked python -c "import sys; from math import hypot; assert sys.prefix
 Expect Git to identify this checkout, Python to report `3.15.x`, and the final command to print `Environment check passed`. In PowerShell, run `$LASTEXITCODE` immediately after the final command to verify exit code `0`. In a POSIX shell, use `echo $?`.
 
 `.python-version` selects the default Python version for the repository. `uv.lock` records resolved package versions. `uv sync --locked` prepares the environment from that lockfile and reports an error when it needs to change. Check the current directory and the error message before changing configuration.
+
+## Reference output
+
+Use the [environment checklist](outputs/environment-checklist.md) when verifying a fresh checkout or a different interpreter.
 
 ## Completion evidence
 
