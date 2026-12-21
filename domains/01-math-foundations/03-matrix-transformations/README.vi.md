@@ -31,6 +31,10 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 
 Lab co giãn `(2, 1)` theo hệ số 3 trên trục x và 2 trên trục y, rồi quay 90° ngược chiều kim đồng hồ. Co giãn trước cho kết quả xấp xỉ `(-2, 6)`. Quay trước cho `(-3, 4)`. Định thức của phép hợp thành là `6`. Bước cuối đối chiếu các phép biến đổi và trị riêng với NumPy trong môi trường riêng.
 
+## Sản phẩm tham khảo
+
+Sau khi tự dự đoán, hãy đối chiếu với [kết quả mẫu khi biến đổi hình vuông đơn vị](outputs/transformed-unit-square.md).
+
 ## Bằng chứng hoàn thành
 
 1. Vẽ hoặc liệt kê ảnh của hai vector cơ sở sau khi co giãn rồi quay. Dựng lại ma trận từ hai cột đó và dùng nó để dự đoán ảnh của `(2, 1)`.

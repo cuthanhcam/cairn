@@ -37,6 +37,10 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 
 The lab scales `(2, 1)` by 3 along x and 2 along y and rotates it 90° counterclockwise. Scaling first gives approximately `(-2, 6)`. Rotating first gives approximately `(-3, 4)`. The composed transform has determinant `6`. The comparison checks transforms and eigenvalues with NumPy in an isolated environment.
 
+## Reference output
+
+After making your prediction, compare it with the [unit-square reference output](outputs/transformed-unit-square.md).
+
 ## Completion evidence
 
 1. Draw or list the images of both standard basis vectors under scaling followed by rotation. Reconstruct the matrix from those columns and use it to predict the image of `(2, 1)`.

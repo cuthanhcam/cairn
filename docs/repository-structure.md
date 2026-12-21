@@ -113,6 +113,12 @@ cairn/
 | Lesson `assessment/` | Exercises, quizzes, or a rubric. Use Markdown for human-facing tasks. Add structured quiz data when a tool consumes it. |
 | Lesson `outputs/` | Small, reviewed learning artifacts such as a worked derivation, residual analysis, or a reproducible result summary. |
 
+Create `outputs/` when a lesson has a result worth keeping, such as an annotated table, a
+worked example, or a reusable checklist. A reference result should identify the input, how to
+reproduce it, and what it demonstrates. It belongs with the lesson. The progress ledger can
+link to separate evidence that the learner produced. See the
+[01.03 unit-square reference](../domains/01-math-foundations/03-matrix-transformations/outputs/transformed-unit-square.md).
+
 For a short lesson, start with the README pair and add folders as needed. The lesson can grow from problem and explanation to implementation, comparison, and evidence. Use the [learning overview](learning-overview.md) for domain scope and lab ideas.
 
 ## Authoring templates

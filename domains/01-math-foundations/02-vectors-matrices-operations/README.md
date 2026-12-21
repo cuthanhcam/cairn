@@ -37,6 +37,10 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 
 The dense-layer demo produces `((2.0, 0.0), (1.0, 1.0))` with shape `(2, 2)`. The core lab uses the standard library. The last command runs the library comparison separately.
 
+## Reference output
+
+Use the [dense layer trace](outputs/dense-layer-trace.md) to check the intermediate arrays after computing one row yourself.
+
 ## Completion evidence
 
 1. Compute one entry of the elementwise product and the corresponding entry of the matrix product by hand. Explain the difference.

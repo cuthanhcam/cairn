@@ -31,6 +31,10 @@ uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-fou
 
 Ví dụ lớp dense cho `((2.0, 0.0), (1.0, 1.0))` với kích thước `(2, 2)`. Lab chính dùng thư viện chuẩn Python. Lệnh cuối chạy phần đối chiếu với thư viện trong môi trường riêng.
 
+## Sản phẩm tham khảo
+
+Sau khi tự tính một hàng, dùng [bảng đối chiếu từng bước của lớp dense](outputs/dense-layer-trace.md) để kiểm tra các mảng trung gian.
+
 ## Bằng chứng hoàn thành
 
 1. Tính tay một phần tử của tích theo phần tử và vị trí tương ứng trong tích ma trận. Giải thích vì sao chúng khác nhau.

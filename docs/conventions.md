@@ -7,6 +7,7 @@
 - Maintain English and Vietnamese editions of core learning material. Project rules, tooling design, and operational records default to English. Place both links near the title of paired pages.
 - The [metadata schema](../schemas/doc-metadata.schema.json) defines indexed records. Use `kind`, `id`, `title`, `lang`, and `status` on indexed editions. Use `draft`, `ready`, and `archived` for editorial readiness. Keep shared teaching fields on the English lesson README and put achieved depth in the [progress ledger input](../progress/ledger.yaml).
 - Prerequisites use lesson IDs and minimum depths. Keep citations with the text they support, external study mappings in local `refs/`, and internal editorial lineage in `derived_from`.
+- Put learning outcomes in the lesson README as capabilities the learner should demonstrate. Use `outputs/` for durable artifacts, such as a worked result, annotated figure, or a reusable checklist. Create the folder when there is an artifact worth keeping and link it from both lesson READMEs. Include inputs, a reproduction command or method, and a short interpretation for numerical results. Put raw runs in `temp/` and link learner-produced evidence separately from the progress ledger.
 
 ## Review and publishing
 

@@ -42,6 +42,10 @@ For an independent library comparison, use an isolated run with the NumPy versio
 uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-foundations/01-linear-algebra-intuition/code/compare_numpy.py
 ```
 
+## Reference output
+
+After predicting the results, compare them with the [projection reference checks](outputs/projection-reference.md).
+
 ## Completion evidence
 
 1. Derive the coefficient from the orthogonality of the residual. Explain why a zero direction has no usable coefficient.

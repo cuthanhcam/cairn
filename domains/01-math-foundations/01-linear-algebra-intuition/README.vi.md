@@ -36,6 +36,10 @@ Với vector đầu vào `(3, 4)` và hướng `(2, 1)`, kết quả lần lư�
 uv run --no-project --python 3.15 --with numpy==2.5.5 python domains/01-math-foundations/01-linear-algebra-intuition/code/compare_numpy.py
 ```
 
+## Sản phẩm tham khảo
+
+Sau khi dự đoán, đối chiếu với [bảng kiểm tra phép chiếu](outputs/projection-reference.md).
+
 ## Bằng chứng hoàn thành
 
 1. Tự suy ra hệ số chiếu từ điều kiện phần dư trực giao với hướng. Giải thích vì sao hướng là vector không thì phép tính hệ số không xác định.

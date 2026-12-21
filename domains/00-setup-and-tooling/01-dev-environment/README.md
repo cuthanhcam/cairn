@@ -38,6 +38,10 @@ Expect Git to identify this checkout, Python to report `3.15.x`, and the final c
 
 `.python-version` selects the default Python version for the repository. `uv.lock` records resolved package versions. `uv sync --locked` prepares the environment from that lockfile and reports an error when it needs to change. Check the current directory and the error message before changing configuration.
 
+## Reference output
+
+Use the [environment checklist](outputs/environment-checklist.md) when verifying a fresh checkout or a different interpreter.
+
 ## Completion evidence
 
 Record the repository root, Python and uv versions, smoke-check command, result, and exit code. Explain why two checkouts can use the same dependency versions even if the Python patch release differs. Predict the result of `hypot(5, 12)` before changing and rerunning the check.
