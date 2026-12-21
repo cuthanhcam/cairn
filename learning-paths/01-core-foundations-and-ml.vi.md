@@ -17,7 +17,8 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 3. [01.02 Vector, ma trận và các phép toán](../domains/01-math-foundations/02-vectors-matrices-operations/README.vi.md). Dự đoán kích thước rồi kiểm chứng một lớp dense trên cả batch.
 
+4. [01.03 Phép biến đổi ma trận](../domains/01-math-foundations/03-matrix-transformations/README.vi.md). Dự đoán ảnh của các điểm, kiểm tra thứ tự biến đổi và liên hệ định thức với diện tích.
 
-Tiếp theo là `01.03 Phép biến đổi ma trận`. Lộ trình sau đó sẽ dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ và domain 02 cho baseline hồi quy và phân loại.
+Tiếp theo là `01.04 Giải tích cho ML`. Lộ trình sau đó sẽ dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ và domain 02 cho baseline hồi quy và phân loại.
 
 Checkpoint đầu tiên gồm một phép suy dẫn đúng, phần triển khai có kiểm thử và đánh giá trên dữ liệu giữ lại kèm giải thích độ bất định.

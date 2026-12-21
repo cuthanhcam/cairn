@@ -17,5 +17,6 @@ Develop the mathematics needed to explain, implement, and evaluate machine learn
 | --- | --- | --- |
 | 01.01 | [Linear algebra intuition](01-linear-algebra-intuition/README.md) | Derive and implement a projection, verify the residual, and interpret a matrix–vector transformation. |
 | 01.02 | [Vectors, matrices, and operations](02-vectors-matrices-operations/README.md) | Predict shapes and implement a batched dense layer with bias broadcasting. |
+| 01.03 | [Matrix transformations](03-matrix-transformations/README.md) | Compose transformations and explain area, orientation, and eigenvectors. |
 
 Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md). For the first mathematical checkpoint, show a derivation, a numerical check, and an interpretation of the result.

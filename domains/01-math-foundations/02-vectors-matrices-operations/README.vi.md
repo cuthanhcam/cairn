@@ -37,4 +37,4 @@ Ví dụ lớp dense cho `((2.0, 0.0), (1.0, 1.0))` với kích thước `(2, 2)
 2. Suy ra kích thước đầu ra của lớp dense và tính tay hàng đầu. Đổi bias thứ hai từ `-5` thành `-3`, dự đoán ô nào thay đổi rồi chạy kiểm chứng.
 3. Tạo ma trận có hai hàng tỷ lệ với nhau. Giải thích vì sao không thể tính nghịch đảo và so với ví dụ khả nghịch.
 
-Ghi lại kích thước dự đoán, lệnh, kết quả quan sát và lời giải thích cho một trường hợp sai dự đoán hoặc bị từ chối.
+Ghi lại kích thước dự đoán, lệnh, kết quả quan sát và lời giải thích cho một trường hợp sai dự đoán hoặc bị từ chối. Tiếp tục với [01.03 Phép biến đổi ma trận](../03-matrix-transformations/README.vi.md).

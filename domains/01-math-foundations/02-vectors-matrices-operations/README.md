@@ -43,4 +43,4 @@ The dense-layer demo produces `((2.0, 0.0), (1.0, 1.0))` with shape `(2, 2)`. Th
 2. Derive the dense layer's output shape and compute its first output row. Change the second bias from `-5` to `-3`, predict which outputs change, and verify your prediction.
 3. Create a matrix with proportional rows. Explain why the inverse fails and compare that failure with the result for the invertible example.
 
-Record your predicted shapes, commands, observed results, and one explanation of a mismatch or rejected input.
+Record your predicted shapes, commands, observed results, and one explanation of a mismatch or rejected input. Continue with [01.03 Matrix transformations](../03-matrix-transformations/README.md).
