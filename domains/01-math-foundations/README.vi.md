@@ -18,5 +18,6 @@ Xây nền toán để giải thích, triển khai và đánh giá các phương
 | 01.02 | [Vector, ma trận và các phép toán](02-vectors-matrices-operations/README.vi.md) | Dự đoán kích thước và triển khai lớp dense xử lý batch với broadcasting bias. |
 | 01.03 | [Phép biến đổi ma trận](03-matrix-transformations/README.vi.md) | Ghép các phép biến đổi và giải thích diện tích, hướng cùng vector riêng. |
 | 01.04 | [Giải tích cho machine learning](04-calculus-for-ml/README.vi.md) | Suy dẫn và kiểm tra gradient hồi quy, rồi kiểm chứng ảnh hưởng của kích thước bước. |
+| 01.05 | [Quy tắc dây chuyền và vi phân tự động](05-chain-rule-and-autodiff/README.vi.md) | Theo dõi các đường gradient dùng chung và triển khai lượt lan truyền ngược vô hướng. |
 
 Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md). Ở checkpoint toán đầu tiên, hãy trình bày phép suy dẫn, phép kiểm tra số và cách diễn giải kết quả.

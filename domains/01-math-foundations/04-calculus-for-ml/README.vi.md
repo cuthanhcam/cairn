@@ -38,4 +38,4 @@ uv run --locked python -m pytest domains/01-math-foundations/04-calculus-for-ml/
 2. Giải thích vì sao giảm bước sai phân giúp ví dụ hàm bậc ba chính xác hơn lúc đầu, rồi phép trừ dấu phẩy động có thể mất độ chính xác khi bước quá nhỏ.
 3. Ghi loss trước cập nhật và sau khi dùng learning rate `0.1` và `1.0`. Giải thích kết quả dựa trên hướng và quãng đường đã đi.
 
-Bài tiếp theo dự kiến là `01.05 Quy tắc dây chuyền và vi phân tự động`.
+Tiếp tục với [01.05 Quy tắc dây chuyền và vi phân tự động](../05-chain-rule-and-autodiff/README.vi.md).

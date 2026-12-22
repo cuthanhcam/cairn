@@ -44,4 +44,4 @@ Compare your predictions with the [derivative and update trace](outputs/gradient
 2. Explain why shrinking the finite-difference step first improves the cubic example and can eventually make subtraction unreliable in floating point.
 3. Record the loss before an update and after updates with learning rates `0.1` and `1.0`. Explain the difference using the direction and the distance moved.
 
-The next planned lesson is `01.05 Chain rule and automatic differentiation`.
+Continue with [01.05 Chain rule and automatic differentiation](../05-chain-rule-and-autodiff/README.md).

@@ -21,6 +21,8 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 5. [01.04 Calculus for machine learning](../domains/01-math-foundations/04-calculus-for-ml/README.md). Check a regression gradient and compare two learning rates.
 
-Next is `01.05 Chain rule and automatic differentiation`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
+6. [01.05 Chain rule and automatic differentiation](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.md). Build and check a backward pass for a shared computation.
+
+Next is `01.06 Probability and distributions`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
 
 The first checkpoint combines a correct derivation, a tested implementation, and an evaluation on held-out data with an explanation of uncertainty.
