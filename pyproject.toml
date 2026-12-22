@@ -23,4 +23,4 @@ extend-exclude = ["refs", "temp", "domains"]
 select = ["E", "F", "I"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "domains"]

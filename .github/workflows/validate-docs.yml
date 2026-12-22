@@ -30,4 +30,5 @@ jobs:
       - run: uv run --locked python -m scripts.export_articles
       - run: uv run --locked ruff check scripts tools tests
       - run: uv run --locked ruff format --check scripts tools tests
-      - run: uv run --locked python -m pytest
+      - name: Test repository tools and lesson labs
+        run: uv run --locked python -m pytest

@@ -178,8 +178,16 @@ def relationship_errors(root: Path, settings: dict, index: Index) -> list[str]:
         data = document.metadata
         label = relative(root, document.path)
         parts = document.path.relative_to(root).parts
-        if lang != "en" and (kind, key, "en") not in index.entries:
-            errors.append(f"{label}: English edition missing for {kind}:{key}")
+        if lang != "en":
+            primary = index.entries.get((kind, key, "en"))
+            if primary is None:
+                errors.append(f"{label}: English edition missing for {kind}:{key}")
+            elif kind in {"article", "reference"} and (
+                set(data.get("derived_from", [])) != set(primary.metadata.get("derived_from", []))
+            ):
+                errors.append(
+                    f"{label}: derived_from differs from the English edition of {kind}:{key}"
+                )
         if kind == "domain":
             domain = registry.get(key)
             if domain is None or parts[:2] != (settings["paths"]["domains"], domain[0]):

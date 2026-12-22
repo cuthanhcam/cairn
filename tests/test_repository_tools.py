@@ -198,6 +198,28 @@ def test_lesson_docs_and_outputs_require_complete_metadata(tmp_path):
     ]
 
 
+def test_translated_articles_preserve_lesson_lineage(tmp_path):
+    english = doc(tmp_path / "vectors.md", derived_from=["lesson:01.01"])
+    vietnamese = doc(tmp_path / "vectors.vi.md", "vi", derived_from=["lesson:01.02"])
+    index = Index(
+        entries={("article", "vectors", "en"): english, ("article", "vectors", "vi"): vietnamese}
+    )
+    for lesson_id in ("01.01", "01.02"):
+        index.entries[("lesson", lesson_id, "en")] = doc(
+            tmp_path / f"{lesson_id}.md",
+            kind="lesson",
+            id=lesson_id,
+            domain_id="01",
+            target_depth="L3",
+            prerequisites=[],
+        )
+    assert relationship_errors(tmp_path, config(), index) == [
+        "vectors.vi.md: derived_from differs from the English edition of article:vectors"
+    ]
+    vietnamese.metadata["derived_from"] = ["lesson:01.01"]
+    assert relationship_errors(tmp_path, config(), index) == []
+
+
 def test_publication_metadata_maps_localized_subtitle_and_accessible_cover(tmp_path):
     validator = schema(ROOT, "doc-metadata")
     publication = {
