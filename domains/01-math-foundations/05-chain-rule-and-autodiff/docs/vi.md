@@ -5,6 +5,7 @@ title: Gradient truyền qua các phép tính dùng chung như thế nào
 lang: vi
 status: ready
 description: Theo quy tắc dây chuyền qua hai đường đến cùng một đầu vào rồi xây bộ vi phân tự động chế độ ngược nhỏ.
+derived_from: ["lesson:01.05"]
 publish: false
 publication:
   slug: gradient-qua-phep-tinh-dung-chung

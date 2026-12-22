@@ -1,3 +1,14 @@
+---
+kind: reference
+id: example-reference-id
+title: Name the reference result
+lang: en
+status: draft
+description: Describe the result and the lesson question it helps answer.
+derived_from: ["lesson:01.03"] # Replace with the actual lesson ID.
+publish: false
+---
+
 # Name the reference result
 
 ## Purpose

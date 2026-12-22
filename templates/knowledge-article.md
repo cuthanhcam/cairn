@@ -6,8 +6,9 @@ lang: en
 status: draft
 description: Summarize the question, method, and takeaway in one sentence.
 publish: false
-# Add applicable fields and replace the example values.
+# For an article inside a lesson, uncomment derived_from and use the actual lesson ID.
 # derived_from: ["lesson:01.03"]
+# Add relevant tags and publication metadata as needed.
 # tags: [linear-algebra]
 # publication:
 #   slug: example-article-slug

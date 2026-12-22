@@ -1,3 +1,14 @@
+---
+kind: reference
+id: gradient-check
+title: Reference trace for derivative checking
+lang: en
+status: ready
+description: Compare central differences with analytic derivatives and measure how two learning rates change the same regression loss.
+derived_from: ["lesson:01.04"]
+publish: false
+---
+
 # Reference trace for derivative checking
 
 Use this trace after predicting the values for [lesson 01.04](../README.md). For

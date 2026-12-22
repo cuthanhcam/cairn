@@ -5,6 +5,7 @@ title: Đọc kích thước ma trận để hiểu một lớp dense
 lang: vi
 status: ready
 description: Đi từ phép tính từng ô đến lớp dense xử lý cả batch, rồi dùng nghịch đảo ma trận 2 × 2 để hiểu khi nào thông tin đầu vào bị mất.
+derived_from: ["lesson:01.02"]
 publish: false
 publication:
   slug: kich-thuoc-ma-tran-va-lop-dense

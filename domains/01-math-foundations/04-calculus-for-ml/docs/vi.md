@@ -5,6 +5,7 @@ title: Từ độ dốc tại một điểm đến bước cập nhật gradient
 lang: vi
 status: ready
 description: Suy dẫn gradient trong một ví dụ hồi quy và xem sai phân trung tâm, kích thước bước trả lời hai câu hỏi khác nhau thế nào.
+derived_from: ["lesson:01.04"]
 publish: false
 publication:
   slug: tu-do-doc-den-cap-nhat-gradient

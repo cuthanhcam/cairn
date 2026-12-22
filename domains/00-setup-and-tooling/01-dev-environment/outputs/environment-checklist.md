@@ -1,3 +1,14 @@
+---
+kind: reference
+id: environment-checklist
+title: Cairn environment checklist
+lang: en
+status: ready
+description: Verify the checkout, locked dependencies, Python version, and isolated execution in a fresh Cairn environment.
+derived_from: ["lesson:00.01"]
+publish: false
+---
+
 # Cairn environment checklist
 
 Use this checklist when setting up a fresh checkout or switching interpreters. Run

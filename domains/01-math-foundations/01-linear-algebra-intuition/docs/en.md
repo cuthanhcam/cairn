@@ -1,6 +1,25 @@
+---
+kind: article
+id: linear-algebra-intuition-and-projections
+title: Linear algebra intuition
+lang: en
+status: ready
+description: Use vector geometry to derive an orthogonal projection, then verify the result with a dot product and a least-squares check.
+derived_from: ["lesson:01.01"]
+tags: [linear-algebra, vectors, orthogonal-projection]
+publish: false
+publication:
+  slug: linear-algebra-intuition-and-projections
+  subtitle: From vector lengths and dot products to an orthogonal projection
+---
+
 # Linear algebra intuition
 
+<!-- cairn:repo-only -->
+
 [Tiếng Việt](vi.md) · [Lesson and lab](../README.md)
+
+<!-- /cairn:repo-only -->
 
 ## Notation
 
@@ -40,4 +59,10 @@ For $v=(3,4)$, use a matrix with rows $(1,2)$ and $(-1,1)$. The output is $(11,1
 
 ## Check the implementation
 
-Read [the source](../code/projections.py), then run the commands on the lesson page. The NumPy comparison solves the one-column least-squares problem independently of the hand-written coefficient. Use an absolute tolerance near zero because floating-point residuals can be slightly nonzero. The demo is sized for finite, moderate-magnitude inputs with matching dimensions.
+<!-- cairn:repo-only -->
+
+Read [the source](../code/projections.py), then run the commands on the lesson page.
+
+<!-- /cairn:repo-only -->
+
+The NumPy comparison solves the one-column least-squares problem independently of the hand-written coefficient. Use an absolute tolerance near zero because floating-point residuals can be slightly nonzero. The demo is sized for finite, moderate-magnitude inputs with matching dimensions.

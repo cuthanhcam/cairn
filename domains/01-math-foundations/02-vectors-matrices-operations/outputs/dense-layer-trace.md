@@ -1,3 +1,14 @@
+---
+kind: reference
+id: dense-layer-trace
+title: Dense layer reference trace
+lang: en
+status: ready
+description: Trace a batch through matrix multiplication, bias broadcasting, and ReLU, then check the effect of changing one bias.
+derived_from: ["lesson:01.02"]
+publish: false
+---
+
 # Dense layer reference trace
 
 This trace records the intermediate arrays that the [lab](../README.md) uses to

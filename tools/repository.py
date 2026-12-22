@@ -72,14 +72,26 @@ def read_index(root: Path, settings: dict) -> Index:
             and len(parts) in {3, 4}
             and path.name in {"README.md", "README.vi.md"}
         )
+        is_lesson_document = (
+            parts[0] == domain_root and len(parts) >= 5 and parts[3] in {"docs", "outputs"}
+        )
         if metadata is None:
-            if label in required or is_domain_index:
+            if label in required or is_domain_index or is_lesson_document:
                 result.errors.append(f"{label}: expected YAML frontmatter")
             continue
         errors = schema_errors(validator, metadata, label)
         result.errors.extend(errors)
         if errors:
             continue
+        if is_lesson_document:
+            missing = {"description", "publish"} - metadata.keys()
+            if not metadata.get("derived_from"):
+                missing.add("derived_from")
+            if missing:
+                fields = ", ".join(sorted(missing))
+                result.errors.append(
+                    f"{label}: missing required lesson document metadata: {fields}"
+                )
         publication = metadata.get("publication", {})
         published = publication.get("published_on")
         updated = publication.get("updated_on")

@@ -5,6 +5,7 @@ title: Ma trận biến đổi không gian như thế nào
 lang: vi
 status: ready
 description: Theo dõi vector cơ sở qua phép quay, co giãn, trượt và phản xạ rồi đọc diện tích và hướng riêng từ cùng một ma trận.
+derived_from: ["lesson:01.03"]
 publish: false
 publication:
   slug: ma-tran-bien-doi-khong-gian

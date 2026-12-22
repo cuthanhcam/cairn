@@ -1,3 +1,14 @@
+---
+kind: reference
+id: backward-trace
+title: Reference forward and backward trace
+lang: en
+status: ready
+description: Verify the forward values and accumulated derivatives of a scalar computation graph with a shared input.
+derived_from: ["lesson:01.05"]
+publish: false
+---
+
 # Reference forward and backward trace
 
 For [lesson 01.05](../README.md), start with inputs $x=2$ and $y=3$. Use $m=xy$
