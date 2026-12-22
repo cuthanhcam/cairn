@@ -2,6 +2,16 @@
 
 [English](en.md) · [Bài học và lab](../README.vi.md)
 
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| $v$, $u$ | v, u | Vector đầu vào và vector chỉ phương. Cần $u\ne0$ để $u$ sinh ra một đường thẳng. |
+| $t$, $p$, $r$ | t, p, r | Hệ số vô hướng dọc theo $u$, vector hình chiếu $p=tu$ và vector phần dư $r=v-p$. |
+| $u\cdot v$ | tích vô hướng của u và v | Tổng các tích của những tọa độ tương ứng. |
+| $\lVert v\rVert$ | chuẩn của v | Độ dài Euclid, bằng căn bậc hai của tổng bình phương các tọa độ. |
+| $\Longrightarrow$ | suy ra | Điều kiện bên trái dẫn tới kết luận bên phải. |
+
 ## Tọa độ, chuẩn và hướng
 
 Vector là một dãy tọa độ có thứ tự. Thứ tự xác định ý nghĩa của từng thành phần. Chẳng hạn, đầu vào `(3, 4)` có thể biểu diễn hai đặc trưng với giá trị lần lượt là ba và bốn đơn vị. Xét về hình học, chuẩn Euclid của vector này là $\sqrt{3^2 + 4^2}=5$. Chia cho chuẩn cho ta vector đơn vị $(3/5, 4/5)$ cùng hướng.

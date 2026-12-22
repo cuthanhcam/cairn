@@ -23,6 +23,16 @@ publication:
 
 You can differentiate a single operation on paper. A model is a chain of operations, and the same input can be used more than once. Automatic differentiation records how each step was computed and combines its local derivatives.
 
+## Notation
+
+| Symbol | How to read it | Meaning here |
+| --- | --- | --- |
+| $x,y,m,s,L$ | x, y, m, s, L | Inputs $x,y$, intermediate product $m$ and sum $s$, and scalar output $L$. |
+| $\partial L/\partial x$ | partial derivative of L with respect to x | Sensitivity of the output to $x$ with $y$ held fixed. |
+| $\bar{s}$ | s bar | In reverse mode, the accumulated sensitivity of $L$ to $s$, equal to $\partial L/\partial s$. |
+| $\dot{x}$, $\dot{s}$ | x dot, s dot | In forward mode, the tangent on $x$ and the tangent propagated to $s$. The input seed $(\dot{x},\dot{y})=(1,0)$ measures change along $x$ while $y$ stays fixed. |
+| $xy$, $s\cdot s$ | x times y, s times s | Multiplication of scalars. The lab writes the second as `s * s` with two operand edges to the same node. |
+
 ## 1. Break a function into operations
 
 Take $m=xy$, $s=m+x$, and $L=s^2$. At $(x,y)=(2,3)$, the forward values are $m=6$, $s=8$, and $L=64$. Think of the graph as the list of operations and the links to their inputs.

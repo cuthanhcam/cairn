@@ -21,6 +21,16 @@ publication:
 
 Bạn có thể tính đạo hàm của một phép toán trên giấy. Một mô hình gồm nhiều phép toán nối tiếp nhau và có thể dùng cùng một đầu vào nhiều lần. Vi phân tự động ghi lại cách từng kết quả được tính rồi kết hợp các đạo hàm cục bộ.
 
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| $x,y,m,s,L$ | x, y, m, s, L | Hai đầu vào $x,y$, tích trung gian $m$, tổng trung gian $s$ và đầu ra vô hướng $L$. |
+| $\partial L/\partial x$ | đạo hàm riêng của L theo x | Độ nhạy của đầu ra đối với $x$ khi giữ $y$ cố định. |
+| $\bar{s}$ | s gạch trên | Trong chế độ ngược, độ nhạy tích lũy của $L$ đối với $s$, bằng $\partial L/\partial s$. |
+| $\dot{x}$, $\dot{s}$ | x chấm, s chấm | Trong chế độ thuận, đây là giá trị tangent tại $x$ và giá trị được truyền đến $s$. Giá trị khởi tạo $(\dot{x},\dot{y})=(1,0)$ đo thay đổi theo hướng $x$ khi $y$ giữ nguyên. |
+| $xy$, $s\cdot s$ | x nhân y, s nhân s | Các phép nhân số vô hướng. Lab viết phép thứ hai là `s * s`, với hai cạnh toán hạng trỏ tới cùng một nút. |
+
 ## 1. Tách hàm số thành các phép toán
 
 Đặt $m=xy$, $s=m+x$ và $L=s^2$. Tại $(x,y)=(2,3)$, lượt tính xuôi cho $m=6$, $s=8$ và $L=64$. Đồ thị ghi các phép toán và liên kết từ chúng về đầu vào tương ứng.

@@ -2,6 +2,16 @@
 
 [Tiếng Việt](vi.md) · [Lesson and lab](../README.md)
 
+## Notation
+
+| Symbol | How to read it | Meaning here |
+| --- | --- | --- |
+| $v$, $u$ | v, u | Input vector and direction vector. The direction must satisfy $u\ne0$ so it spans a line. |
+| $t$, $p$, $r$ | t, p, r | Scalar coefficient along $u$, projected vector $p=tu$, and residual vector $r=v-p$. |
+| $u\cdot v$ | u dot v | Dot product, the sum of products of corresponding coordinates. |
+| $\lVert v\rVert$ | norm of v | Euclidean length, the square root of the sum of squared coordinates. |
+| $\Longrightarrow$ | implies | The condition on the left gives the conclusion on the right. |
+
 ## Coordinates, norm, and direction
 
 A vector is an ordered set of coordinates. The order fixes the meaning of each component. For example, an input `(3, 4)` could represent two features with three and four units in their respective coordinates. Interpreted geometrically, its Euclidean norm is $\sqrt{3^2 + 4^2}=5$. Dividing by its norm gives the unit vector $(3/5, 4/5)$ in the same direction.

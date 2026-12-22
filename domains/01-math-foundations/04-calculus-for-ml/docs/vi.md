@@ -21,6 +21,18 @@ publication:
 
 Giả sử đường hồi quy thường xuyên dự đoán thấp hơn số đo. Đạo hàm cho biết loss thay đổi ra sao khi bạn dịch một tham số một chút. Gradient gom các tốc độ thay đổi này để bạn điều chỉnh nhiều tham số cùng lúc.
 
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| $f(x)$, $h$ | f tại x, h | Giá trị hàm tại $x$ và một bước nhỏ khác 0 trên trục đầu vào. Sai phân trung tâm lấy giá trị tại $x+h$ và $x-h$. |
+| $\hat y$, $w$, $b$ | y mũ, w, b | Giá trị dự đoán, hệ số góc và hệ số chặn của đường thẳng $\hat y=wx+b$. |
+| $x_i$, $y_i$, $r_i$, $n$ | x chỉ số i, y chỉ số i, r chỉ số i, n | Đầu vào, giá trị mục tiêu và phần dư của mẫu $i$, với tổng cộng $n$ mẫu. |
+| $L$, $\sum_i$ | hàm mất mát L, tổng theo i | Mất mát bình phương trung bình và phép cộng qua tất cả các mẫu. |
+| $\partial L/\partial w$, $\nabla L$ | đạo hàm riêng của L theo w, gradient của L | Ký hiệu đầu theo dõi mức thay đổi khi thay $w$ và giữ $b$ cố định. Ký hiệu sau gom các đạo hàm riêng theo thứ tự tham số $(w,b)$. |
+| $\theta$, $\eta$, $\Delta$ | theta, eta, delta hoa | Các chữ Hy Lạp biểu thị vector tham số $(w,b)$, tốc độ học và độ dịch chuyển của tham số. Bước sai phân $h$ dùng để ước lượng đạo hàm. |
+| $\approx$, $\lVert\nabla L\rVert$ | xấp xỉ bằng, chuẩn của gradient | Quan hệ xấp xỉ và độ dài Euclid của vector gradient. |
+
 ## 1. Từ cát tuyến đến độ dốc tại một điểm
 
 Thương $(f(x+h)-f(x))/h$ là độ dốc giữa hai điểm. Đạo hàm là giới hạn của thương này khi $h$ tiến về không, nếu giới hạn tồn tại. Với $f(x)=x^3$, đạo hàm tại $x=2$ là $12$. Sai phân trung tâm lấy giá trị hàm ở hai phía:

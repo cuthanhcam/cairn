@@ -23,6 +23,18 @@ publication:
 
 A dense layer compresses several operations into `relu(X @ W + b)`. The shapes tell you which values interact, how many outputs you get, and where a dimension error originated. Write them down before evaluating a single number.
 
+## Notation
+
+| Symbol | How to read it | Meaning here |
+| --- | --- | --- |
+| `X`, `W`, `b` | X, W, b | Batch of samples, weight matrix, and bias vector. Each row of `X` is one sample and each column of `W` produces one output feature. |
+| `m`, `n`, `p` | m, n, p | Sizes of the row, shared, and output column axes in the product shape rule. |
+| `X[i, j]` | X at row i, column j | An entry of a NumPy array, with indices starting at zero. The lab's nested tuples use `X[i][j]`. |
+| $A$, $B$ and $a,b,c,d$ | capital A and B, lowercase a through d | Example matrices and the four entries of a generic 2 × 2 matrix in row order. The lowercase $b$ in the inverse formula is a matrix entry. |
+| $A\odot B$, $AB$ | elementwise product, matrix product | NumPy writes these as `A * B` and `A @ B`, respectively. |
+| $A^{-1}$, $I$ | inverse of A, identity matrix | When the inverse exists, $AA^{-1}=I$. The identity matrix leaves a vector unchanged. |
+| $\max(0,z)$ | maximum of zero and z | ReLU applied to one pre-activation value $z$. |
+
 ## 1. Give every axis a meaning
 
 A vector such as `(1, 2, -1)` can represent three features of one sample. A batch puts one sample on each row. In a batch with two rows and three columns, `X[1, 2]` is the third feature of the second sample. Transposing a matrix of shape `(m, n)` swaps the axes and gives shape `(n, m)`.

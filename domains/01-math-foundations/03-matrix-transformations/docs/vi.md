@@ -21,6 +21,19 @@ publication:
 
 Một ma trận 2D mô tả cách cả mặt phẳng được biến đổi. Để hình dung, hãy bắt đầu với hai trục tọa độ. Sau đó xem hướng nào vẫn nằm trên đường thẳng cũ và khi nào có thể tìm lại hình ban đầu.
 
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| $A$, $v$, $Av$ | A, v, A nhân v | Ma trận biến đổi, vector cột đầu vào và ảnh của vector đó. Các chữ $x,y,z$ chỉ các tọa độ. |
+| $e_1$, $e_2$ | e chỉ số 1, e chỉ số 2 | Vector cơ sở chuẩn dọc theo trục x và trục y. |
+| $R$, $S$, $RS$ | R, S, R nhân S | Phép quay, phép co giãn và phép hợp thực hiện co giãn trước. |
+| $\theta$ | theta | Chữ Hy Lạp biểu thị góc quay. Lab nhận góc theo đơn vị độ. |
+| $\det(A)$ | định thức của A | Trong hai chiều, trị tuyệt đối cho hệ số thay đổi diện tích. Khi định thức khác 0, dấu của nó cho biết hướng được giữ hay đảo. |
+| $\lambda$, $I$ | lambda, ma trận đơn vị | Chữ Hy Lạp biểu thị trị riêng và ma trận giữ nguyên mọi đầu vào khi nhân. |
+| $P$, $\operatorname{diag}(2,1)$ | P, ma trận đường chéo có các phần tử 2 và 1 | Các cột của $P$ là các vector riêng. Ma trận đường chéo chứa các trị riêng tương ứng theo cùng thứ tự. |
+| $i$ | đơn vị ảo | Số phức thỏa mãn $i^2=-1$. |
+
 ## 1. Đọc các cột như ảnh của vector cơ sở
 
 Ta dùng quy ước vector cột. Gọi $e_1=(1,0)$ và $e_2=(0,1)$. Với mọi $(x,y)$,
@@ -56,7 +69,7 @@ Gọi $S$ là phép co giãn theo $(3,2)$ và $R$ là phép quay 90° ngược c
 
 ## 4. Tìm những hướng vẫn nằm trên đường thẳng cũ
 
-Vector khác không $v$ là vector riêng nếu $Av=\lambda v$. Phép biến đổi giữ đường thẳng đi qua $v$, còn $\lambda$ là hệ số co giãn có dấu. Muốn tìm các giá trị $\lambda$, giải $\det(A-\lambda I)=0$ để phương trình $(A-\lambda I)v=0$ có thể có nghiệm khác không.
+Vector khác không $v$ là vector riêng nếu $Av=\lambda v$. Trị riêng $\lambda$ là hệ số co giãn có dấu dọc theo đường thẳng do $v$ sinh ra. Khi $\lambda=0$, phép biến đổi đưa cả đường thẳng về gốc tọa độ. Muốn tìm các giá trị $\lambda$, giải $\det(A-\lambda I)=0$ để phương trình $(A-\lambda I)v=0$ có thể có nghiệm khác không.
 
 Với $A=\begin{bmatrix}2&1\\0&1\end{bmatrix}$, phương trình đặc trưng là $(2-\lambda)(1-\lambda)=0$. Với $\lambda=2$, chọn $v=(1,0)$. Với $\lambda=1$, chọn $v=(-1,1)$. Nhân trực tiếp cho $A(1,0)=(2,0)$ và $A(-1,1)=(-1,1)$. Hai vector riêng độc lập tạo thành một cơ sở. Nếu $P$ nhận hai vector ấy làm cột, ta viết được $A=P\operatorname{diag}(2,1)P^{-1}$.
 

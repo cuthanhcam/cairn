@@ -23,6 +23,19 @@ publication:
 
 A 2D matrix describes where a whole plane goes. To see how, start with the two coordinate axes. Then ask which directions survive the transformation and whether the transformed shape can be mapped back.
 
+## Notation
+
+| Symbol | How to read it | Meaning here |
+| --- | --- | --- |
+| $A$, $v$, $Av$ | A, v, A times v | Transformation matrix, input column vector, and its image. The letters $x,y,z$ denote coordinates. |
+| $e_1$, $e_2$ | e sub one, e sub two | Standard basis vectors along the x- and y-axes. |
+| $R$, $S$, $RS$ | R, S, R times S | Rotation, scaling, and their composition with scaling applied first. |
+| $\theta$ | theta | Greek letter for the rotation angle. The lab takes angles in degrees. |
+| $\det(A)$ | determinant of A | In two dimensions its magnitude scales area and its sign tracks orientation when the determinant is nonzero. |
+| $\lambda$, $I$ | lambda, identity matrix | Greek letter for an eigenvalue and the matrix that leaves every input unchanged. |
+| $P$, $\operatorname{diag}(2,1)$ | P, diagonal matrix with entries two and one | $P$ collects the eigenvectors as columns. The diagonal matrix stores their corresponding eigenvalues in the same order. |
+| $i$ | imaginary unit | The complex number satisfying $i^2=-1$. |
+
 ## 1. Read the columns as images of the basis
 
 Use column vectors. Let $e_1=(1,0)$ and $e_2=(0,1)$. For any $(x,y)$,
@@ -58,7 +71,7 @@ The images of the two basis vectors form the edges of the transformed unit squar
 
 ## 4. Find the directions that stay on their lines
 
-A nonzero vector $v$ is an eigenvector if $Av=\lambda v$. The transform preserves the line through $v$, and $\lambda$ gives its signed scaling. To find the possible values of $\lambda$, solve $\det(A-\lambda I)=0$ so that $(A-\lambda I)v=0$ can have a nonzero solution.
+A nonzero vector $v$ is an eigenvector if $Av=\lambda v$. The eigenvalue $\lambda$ gives the signed scale along the line spanned by $v$. When $\lambda=0$, the transform collapses that line to the origin. To find the possible values of $\lambda$, solve $\det(A-\lambda I)=0$ so that $(A-\lambda I)v=0$ can have a nonzero solution.
 
 For $A=\begin{bmatrix}2&1\\0&1\end{bmatrix}$, the characteristic equation is $(2-\lambda)(1-\lambda)=0$. At $\lambda=2$, use $v=(1,0)$. At $\lambda=1$, use $v=(-1,1)$. Multiplying confirms $A(1,0)=(2,0)$ and $A(-1,1)=(-1,1)$. These independent eigenvectors form a basis. With those vectors as columns of $P$, the matrix can be written as $P\operatorname{diag}(2,1)P^{-1}$.
 

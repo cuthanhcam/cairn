@@ -23,6 +23,18 @@ publication:
 
 Suppose a fitted line consistently predicts values that are too small. The derivative tells you how the loss changes if you adjust one parameter a little. The gradient collects those rates so you can decide how to adjust all parameters together.
 
+## Notation
+
+| Symbol | How to read it | Meaning here |
+| --- | --- | --- |
+| $f(x)$, $h$ | f of x, h | Function value at $x$ and a small, nonzero input step. Central differences sample at $x+h$ and $x-h$. |
+| $\hat y$, $w$, $b$ | y hat, w, b | Predicted target, slope, and intercept of the line $\hat y=wx+b$. |
+| $x_i$, $y_i$, $r_i$, $n$ | x sub i, y sub i, r sub i, n | Input, target, and residual for sample $i$, with $n$ samples total. |
+| $L$, $\sum_i$ | loss L, sum over i | Mean squared loss and summation over all samples. |
+| $\partial L/\partial w$, $\nabla L$ | partial derivative of L with respect to w, gradient of L | The first varies $w$ while holding $b$ fixed. The second collects the partial derivatives in parameter order $(w,b)$. |
+| $\theta$, $\eta$, $\Delta$ | theta, eta, capital delta | Greek letters for the parameter vector $(w,b)$, the learning rate, and the parameter displacement. The finite-difference step $h$ is used to estimate a derivative. |
+| $\approx$, $\lVert\nabla L\rVert$ | approximately equal, norm of the gradient | An approximation and the Euclidean length of the gradient vector. |
+
 ## 1. From a secant to a local slope
 
 The quotient $(f(x+h)-f(x))/h$ is the slope between two points. The derivative is its limit as $h$ tends to zero when that limit exists. For $f(x)=x^3$, the derivative at $x=2$ is $12$. The central difference samples on both sides:

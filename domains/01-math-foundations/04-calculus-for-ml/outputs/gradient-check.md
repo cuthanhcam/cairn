@@ -11,7 +11,8 @@ $f(x)=x^3$ at $x=2$, the analytic derivative is $12$.
 
 For inputs `(0, 1, 2)`, targets `(1, 3, 5)`, and initial `(w, b) = (1, 0)`,
 both the analytic and numerical gradients round to `(-5.333333, -4.000000)`.
-Both learning-rate experiments start from the same parameters.
+Here `w` is the slope, `b` the intercept, and the gradient is reported in that
+order. Both learning-rate experiments start from the same parameters.
 
 | State | Mean squared loss |
 | --- | --- |
