@@ -19,7 +19,7 @@ def render_ledger(records: list[dict], output: str) -> str:
         "# Learning progress",
         "",
         "Generated from [ledger.yaml](ledger.yaml).",
-        "Run `python -m scripts.build_ledger` after recording evidence.",
+        "Run `uv run --locked python -m scripts.build_ledger` after recording evidence.",
         "",
     ]
     if not records:

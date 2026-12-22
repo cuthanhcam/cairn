@@ -1,32 +1,8 @@
----
-kind: article
-id: understanding-regression-residuals
-title: Understanding regression residuals
-lang: en
-status: draft
-description: Interpret residual plots and identify signals of model misspecification.
-publish: false
-publication:
-  slug: understanding-regression-residuals
-  subtitle: A worked example for evaluating a regression baseline
----
+# Article export checklist
 
-# Understanding regression residuals
+Use the [knowledge article template](knowledge-article.md) for the article itself. Review each language edition before opting it into export.
 
-## Question
-
-State the reader's question and the expected takeaway.
-
-## Explanation and worked example
-
-Use portable Markdown and relative links to assets or other eligible editions.
-
-## Limits and further reading
-
-Describe where the conclusion holds and include any public attribution the reader needs.
-
-<!--
-Before opting in, review the title, localized description, body links, and attribution.
-Add actual authors, publication dates, and a canonical URL when applicable.
-If the edition has a cover, set both publication.cover and publication.cover_alt.
--->
+- Check the title and localized description. Keep the stable article ID across translations. For a lesson article, record the corresponding lesson ID in `derived_from`, for example `derived_from: ["lesson:01.03"]`.
+- Use portable Markdown and review attribution in the prose. Keep language switch and local lab links in the repository navigation block. Review links and assets against the [publishing conventions](../docs/conventions.md#review-and-publishing).
+- Add authors, publication dates, and a canonical URL when applicable. Use `publication.slug` for a custom URL slug and `publication.subtitle` for context. If an edition has a cover, set both `publication.cover` and `publication.cover_alt`.
+- Set `status: ready` and `publish: true` for the approved edition. Run `uv run --locked python -m scripts.export_articles` to inspect the export plan.

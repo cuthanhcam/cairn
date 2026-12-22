@@ -174,6 +174,52 @@ def test_current_repo_index_uses_bilingual_roadmap():
     assert ("roadmap", "cairn-roadmap", "vi") in index.entries
 
 
+def test_lesson_docs_and_outputs_require_complete_metadata(tmp_path):
+    settings = config()
+    settings["markdown"]["indexed_files"] = []
+    schema_path = tmp_path / "schemas/doc-metadata.schema.json"
+    schema_path.parent.mkdir()
+    schema_path.write_bytes((ROOT / "schemas/doc-metadata.schema.json").read_bytes())
+    lesson = tmp_path / "domains/01-math-foundations/01-vectors"
+    explanation = lesson / "docs/en.md"
+    explanation.parent.mkdir(parents=True)
+    explanation.write_text("# Vectors\n", encoding="utf-8")
+    output = lesson / "outputs/reference.md"
+    output.parent.mkdir()
+    output.write_text(
+        "---\nkind: reference\nid: vectors-reference\ntitle: Reference\nlang: en\n"
+        "status: draft\nderived_from: []\n---\n\n# Reference\n",
+        encoding="utf-8",
+    )
+    assert read_index(tmp_path, settings).errors == [
+        "domains/01-math-foundations/01-vectors/docs/en.md: expected YAML frontmatter",
+        "domains/01-math-foundations/01-vectors/outputs/reference.md: "
+        "missing required lesson document metadata: derived_from, description, publish",
+    ]
+
+
+def test_translated_articles_preserve_lesson_lineage(tmp_path):
+    english = doc(tmp_path / "vectors.md", derived_from=["lesson:01.01"])
+    vietnamese = doc(tmp_path / "vectors.vi.md", "vi", derived_from=["lesson:01.02"])
+    index = Index(
+        entries={("article", "vectors", "en"): english, ("article", "vectors", "vi"): vietnamese}
+    )
+    for lesson_id in ("01.01", "01.02"):
+        index.entries[("lesson", lesson_id, "en")] = doc(
+            tmp_path / f"{lesson_id}.md",
+            kind="lesson",
+            id=lesson_id,
+            domain_id="01",
+            target_depth="L3",
+            prerequisites=[],
+        )
+    assert relationship_errors(tmp_path, config(), index) == [
+        "vectors.vi.md: derived_from differs from the English edition of article:vectors"
+    ]
+    vietnamese.metadata["derived_from"] = ["lesson:01.01"]
+    assert relationship_errors(tmp_path, config(), index) == []
+
+
 def test_publication_metadata_maps_localized_subtitle_and_accessible_cover(tmp_path):
     validator = schema(ROOT, "doc-metadata")
     publication = {

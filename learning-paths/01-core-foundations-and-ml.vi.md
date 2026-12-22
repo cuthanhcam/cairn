@@ -19,6 +19,18 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 4. [01.03 Phép biến đổi ma trận](../domains/01-math-foundations/03-matrix-transformations/README.vi.md). Dự đoán ảnh của các điểm, kiểm tra thứ tự biến đổi và liên hệ định thức với diện tích.
 
-Tiếp theo là `01.04 Giải tích cho ML`. Lộ trình sau đó sẽ dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ và domain 02 cho baseline hồi quy và phân loại.
+5. [01.04 Giải tích cho machine learning](../domains/01-math-foundations/04-calculus-for-ml/README.vi.md). Kiểm tra gradient hồi quy và so sánh hai learning rate.
 
-Checkpoint đầu tiên gồm một phép suy dẫn đúng, phần triển khai có kiểm thử và đánh giá trên dữ liệu giữ lại kèm giải thích độ bất định.
+6. [01.05 Quy tắc dây chuyền và vi phân tự động](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.vi.md). Xây và kiểm tra lượt lan truyền ngược khi nhiều phép tính dùng chung đầu vào.
+
+Tiếp theo là `01.06 Xác suất và các phân phối`, sau đó là `01.07 Định lý Bayes`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
+
+## Checkpoint toán
+
+Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.vi.md#checkpoint-toán). Chuẩn bị một phép suy dẫn, một phép kiểm tra số và một mô phỏng giải thích biến thiên do lấy mẫu.
+
+## Checkpoint ML cổ điển
+
+1. Triển khai một baseline hồi quy rồi đối chiếu với thư viện trên cùng đầu vào.
+2. Giải thích cách chia dữ liệu và chọn chỉ số. Báo cáo lỗi trên dữ liệu giữ lại, rồi giải thích phép đánh giá cho phép kết luận gì về khả năng khái quát và độ bất định.
+3. Lưu phần đối chiếu có thể chạy lại, kiểm thử và tóm tắt đánh giá dưới dạng [bằng chứng học tập](../progress/README.md).

@@ -13,10 +13,34 @@ knowledge_area: foundations
 
 Develop the mathematics needed to explain, implement, and evaluate machine learning methods. The planned scope includes linear algebra, calculus, probability, statistics, optimization, and numerical methods. See the [learning overview](../../docs/learning-overview.md#01-mathematical-foundations) for the map.
 
+## Available lessons
+
 | ID | Lesson | Outcome |
 | --- | --- | --- |
 | 01.01 | [Linear algebra intuition](01-linear-algebra-intuition/README.md) | Derive and implement a projection, verify the residual, and interpret a matrix–vector transformation. |
 | 01.02 | [Vectors, matrices, and operations](02-vectors-matrices-operations/README.md) | Predict shapes and implement a batched dense layer with bias broadcasting. |
 | 01.03 | [Matrix transformations](03-matrix-transformations/README.md) | Compose transformations and explain area, orientation, and eigenvectors. |
+| 01.04 | [Calculus for machine learning](04-calculus-for-ml/README.md) | Derive and check a regression gradient, then verify the effect of step size. |
+| 01.05 | [Chain rule and automatic differentiation](05-chain-rule-and-autodiff/README.md) | Trace shared gradient paths and implement a scalar backward pass. |
 
-Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md). For the first mathematical checkpoint, show a derivation, a numerical check, and an interpretation of the result.
+Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md).
+
+## Planned lessons for the first path
+
+The table gives the suggested study order. Lesson IDs stay fixed when the order changes.
+
+| When | Lesson IDs and topics | Intended capability |
+| --- | --- | --- |
+| Next | 01.06 Probability and distributions | Calculate probabilities for a discrete distribution and compare repeated simulations with the theoretical mean and variation. |
+| After 01.06 | 01.07 Bayes' theorem | Compute conditional probabilities and explain how the base rate affects a posterior. |
+| Before the first regression evaluation | 01.15 Statistics for ML | Use sampling variability and uncertainty to explain what an estimate can support. |
+| Before implementing or comparing regression solvers | 01.17 Linear systems, 01.08 Optimization | Relate least squares to projections and compare solutions or gradient updates on a small problem. |
+| When a later lab needs them | 01.16 Sampling methods, 01.13 Numerical stability, 01.09 Information theory, 01.10 Dimensionality reduction, 01.11 Singular value decomposition | Extend the core with Monte Carlo methods, diagnose numerical errors, interpret cross-entropy, or explain PCA and low-rank approximations. |
+
+## Mathematics checkpoint
+
+1. Derive an orthogonal projection for a new vector pair and verify that the residual is perpendicular to the direction.
+2. Derive a regression gradient, check it numerically at a new parameter setting, and explain the effect of the chosen step size.
+3. Compare repeated samples from a discrete probability model with its theoretical expectation. Report the assumptions, sample sizes, seeds, and observed variation.
+
+Record the derivations and checks as [learning evidence](../../progress/README.md). The [classical ML checkpoint](../../learning-paths/01-core-foundations-and-ml.md#classical-ml-checkpoint) uses these foundations in a held-out evaluation.

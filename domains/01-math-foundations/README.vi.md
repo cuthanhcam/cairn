@@ -12,10 +12,34 @@ status: draft
 
 Xây nền toán để giải thích, triển khai và đánh giá các phương pháp machine learning. Phạm vi dự kiến gồm đại số tuyến tính, giải tích, xác suất, thống kê, tối ưu hóa và phương pháp số. Xem [bản đồ kiến thức](../../docs/learning-overview.vi.md#01-nền-tảng-toán-học) để tra các cụm bài.
 
+## Bài học đã có
+
 | ID | Bài học | Kết quả cần đạt |
 | --- | --- | --- |
 | 01.01 | [Trực giác đại số tuyến tính](01-linear-algebra-intuition/README.vi.md) | Suy dẫn và triển khai phép chiếu, kiểm tra phần dư và diễn giải phép biến đổi ma trận–vector. |
 | 01.02 | [Vector, ma trận và các phép toán](02-vectors-matrices-operations/README.vi.md) | Dự đoán kích thước và triển khai lớp dense xử lý batch với broadcasting bias. |
 | 01.03 | [Phép biến đổi ma trận](03-matrix-transformations/README.vi.md) | Ghép các phép biến đổi và giải thích diện tích, hướng cùng vector riêng. |
+| 01.04 | [Giải tích cho machine learning](04-calculus-for-ml/README.vi.md) | Suy dẫn và kiểm tra gradient hồi quy, rồi kiểm chứng ảnh hưởng của kích thước bước. |
+| 01.05 | [Quy tắc dây chuyền và vi phân tự động](05-chain-rule-and-autodiff/README.vi.md) | Theo dõi các đường gradient dùng chung và triển khai lượt lan truyền ngược vô hướng. |
 
-Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md). Ở checkpoint toán đầu tiên, hãy trình bày phép suy dẫn, phép kiểm tra số và cách diễn giải kết quả.
+Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md).
+
+## Các bài dự kiến cho lộ trình đầu tiên
+
+Bảng ghi thứ tự học đề xuất. Mã bài giữ nguyên khi thứ tự học thay đổi.
+
+| Khi nào | Mã bài và chủ đề | Năng lực cần đạt |
+| --- | --- | --- |
+| Tiếp theo | 01.06 Xác suất và các phân phối | Tính xác suất của một phân phối rời rạc rồi so sánh kết quả mô phỏng nhiều lần với kỳ vọng và độ biến thiên lý thuyết. |
+| Sau 01.06 | 01.07 Định lý Bayes | Tính xác suất có điều kiện và giải thích ảnh hưởng của tỷ lệ nền đến xác suất hậu nghiệm. |
+| Trước lần đánh giá hồi quy đầu tiên | 01.15 Thống kê cho ML | Dùng biến thiên do lấy mẫu và độ bất định để giải thích có thể kết luận gì từ một ước lượng. |
+| Trước khi triển khai hoặc so sánh các cách giải hồi quy | 01.17 Hệ phương trình tuyến tính, 01.08 Tối ưu hóa | Liên hệ bình phương tối thiểu với phép chiếu, rồi so sánh nghiệm hoặc các bước cập nhật gradient trên một bài toán nhỏ. |
+| Khi lab sau cần | 01.16 Phương pháp lấy mẫu, 01.13 Ổn định số, 01.09 Lý thuyết thông tin, 01.10 Giảm chiều, 01.11 Phân rã giá trị kỳ dị | Mở rộng kiến thức nền với phương pháp Monte Carlo, chẩn đoán sai số số học, diễn giải cross-entropy hoặc giải thích PCA và xấp xỉ hạng thấp. |
+
+## Checkpoint toán
+
+1. Suy dẫn phép chiếu trực giao cho một cặp vector mới và kiểm tra phần dư vuông góc với hướng chiếu.
+2. Suy dẫn gradient của bài toán hồi quy, kiểm tra bằng tính toán số tại bộ tham số mới và giải thích tác động của kích thước bước.
+3. So sánh các mẫu lặp lại từ một mô hình xác suất rời rạc với kỳ vọng lý thuyết. Ghi lại giả định, cỡ mẫu, seed và mức biến thiên quan sát được.
+
+Ghi lại phép suy dẫn và kết quả kiểm tra dưới dạng [bằng chứng học tập](../../progress/README.md). [Checkpoint ML cổ điển](../../learning-paths/01-core-foundations-and-ml.vi.md#checkpoint-ml-cổ-điển) áp dụng các nền tảng này vào đánh giá trên dữ liệu giữ lại.

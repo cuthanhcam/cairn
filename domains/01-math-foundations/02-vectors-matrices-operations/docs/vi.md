@@ -5,6 +5,7 @@ title: Đọc kích thước ma trận để hiểu một lớp dense
 lang: vi
 status: ready
 description: Đi từ phép tính từng ô đến lớp dense xử lý cả batch, rồi dùng nghịch đảo ma trận 2 × 2 để hiểu khi nào thông tin đầu vào bị mất.
+derived_from: ["lesson:01.02"]
 publish: false
 publication:
   slug: kich-thuoc-ma-tran-va-lop-dense
@@ -20,6 +21,18 @@ publication:
 <!-- /cairn:repo-only -->
 
 Một lớp dense gói nhiều phép tính trong `relu(X @ W + b)`. Kích thước cho biết giá trị nào tương tác với nhau, có bao nhiêu đầu ra và lỗi sai chiều phát sinh ở đâu. Hãy ghi kích thước ra trước khi tính từng số.
+
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| `X`, `W`, `b` | X, W, b | Lô mẫu, ma trận trọng số và vector bias. Mỗi hàng của `X` là một mẫu, còn mỗi cột của `W` tạo ra một đặc trưng đầu ra. |
+| `m`, `n`, `p` | m, n, p | Kích thước trục hàng, trục chung và trục cột đầu ra trong quy tắc kích thước của phép nhân ma trận. |
+| `X[i, j]` | X ở hàng i, cột j | Một phần tử của mảng NumPy, với chỉ số bắt đầu từ 0. Lab dùng tuple lồng nhau nên viết `X[i][j]`. |
+| $A$, $B$ và $a,b,c,d$ | A và B viết hoa, a đến d viết thường | Hai ma trận ví dụ và bốn phần tử của ma trận 2 × 2 tổng quát, đọc theo từng hàng. Trong công thức nghịch đảo, $b$ viết thường là một phần tử ma trận. |
+| $A\odot B$, $AB$ | tích theo phần tử, tích ma trận | NumPy viết tương ứng là `A * B` và `A @ B`. |
+| $A^{-1}$, $I$ | nghịch đảo của A, ma trận đơn vị | Khi nghịch đảo tồn tại, $AA^{-1}=I$. Ma trận đơn vị giữ nguyên vector khi nhân với nó. |
+| $\max(0,z)$ | giá trị lớn hơn giữa 0 và z | Hàm ReLU áp dụng cho một giá trị $z$ trước kích hoạt. |
 
 ## 1. Gán ý nghĩa cho từng trục
 

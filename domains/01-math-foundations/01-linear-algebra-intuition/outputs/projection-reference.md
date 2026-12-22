@@ -1,3 +1,14 @@
+---
+kind: reference
+id: projection-reference
+title: Projection reference checks
+lang: en
+status: ready
+description: Check an orthogonal projection with oblique, rescaled, and orthogonal inputs and verify the residual.
+derived_from: ["lesson:01.01"]
+publish: false
+---
+
 # Projection reference checks
 
 Use this table after predicting the projection of each input onto the line spanned by

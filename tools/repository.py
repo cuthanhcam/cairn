@@ -72,14 +72,26 @@ def read_index(root: Path, settings: dict) -> Index:
             and len(parts) in {3, 4}
             and path.name in {"README.md", "README.vi.md"}
         )
+        is_lesson_document = (
+            parts[0] == domain_root and len(parts) >= 5 and parts[3] in {"docs", "outputs"}
+        )
         if metadata is None:
-            if label in required or is_domain_index:
+            if label in required or is_domain_index or is_lesson_document:
                 result.errors.append(f"{label}: expected YAML frontmatter")
             continue
         errors = schema_errors(validator, metadata, label)
         result.errors.extend(errors)
         if errors:
             continue
+        if is_lesson_document:
+            missing = {"description", "publish"} - metadata.keys()
+            if not metadata.get("derived_from"):
+                missing.add("derived_from")
+            if missing:
+                fields = ", ".join(sorted(missing))
+                result.errors.append(
+                    f"{label}: missing required lesson document metadata: {fields}"
+                )
         publication = metadata.get("publication", {})
         published = publication.get("published_on")
         updated = publication.get("updated_on")
@@ -166,8 +178,16 @@ def relationship_errors(root: Path, settings: dict, index: Index) -> list[str]:
         data = document.metadata
         label = relative(root, document.path)
         parts = document.path.relative_to(root).parts
-        if lang != "en" and (kind, key, "en") not in index.entries:
-            errors.append(f"{label}: English edition missing for {kind}:{key}")
+        if lang != "en":
+            primary = index.entries.get((kind, key, "en"))
+            if primary is None:
+                errors.append(f"{label}: English edition missing for {kind}:{key}")
+            elif kind in {"article", "reference"} and (
+                set(data.get("derived_from", [])) != set(primary.metadata.get("derived_from", []))
+            ):
+                errors.append(
+                    f"{label}: derived_from differs from the English edition of {kind}:{key}"
+                )
         if kind == "domain":
             domain = registry.get(key)
             if domain is None or parts[:2] != (settings["paths"]["domains"], domain[0]):

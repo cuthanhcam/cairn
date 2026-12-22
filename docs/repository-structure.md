@@ -39,6 +39,7 @@ cairn/
 ├── docs/
 │   ├── initialization.md
 │   ├── learning-overview.md / learning-overview.vi.md
+│   ├── lesson-coverage.md
 │   ├── repository-structure.md
 │   ├── conventions.md
 │   └── architecture.md
@@ -46,21 +47,21 @@ cairn/
 │   ├── 00-setup-and-tooling/
 │   ├── 01-math-foundations/
 │   │   ├── README.md / README.vi.md
-│   │   └── 01-vectors-and-projections/
+│   │   └── 01-linear-algebra-intuition/
 │   │       ├── README.md / README.vi.md
 │   │       ├── docs/
 │   │       │   ├── en.md / vi.md
 │   │       │   └── assets/
 │   │       ├── code/
 │   │       │   ├── projections.py
-│   │       │   └── tests/
+│   │       │   └── test_projections.py
 │   │       ├── notebooks/
 │   │       │   └── projection-demo.ipynb
 │   │       ├── assessment/
 │   │       │   ├── README.md
 │   │       │   └── rubric.md
 │   │       └── outputs/
-│   │           └── residual-analysis.md
+│   │           └── projection-reference.md
 │   ├── 02-ml-fundamentals/
 │   └── ...                                 # See the generated domain index
 ├── learning-paths/
@@ -68,8 +69,10 @@ cairn/
 ├── roadmap/
 │   └── master-domains.md                    # Generated registry view
 ├── progress/
+│   ├── README.md                           # How to save learner evidence
 │   ├── ledger.yaml                         # Recorded evidence
 │   ├── ledger.md                           # Generated reader view
+│   ├── evidence/                           # Reviewed work, organized by lesson ID
 │   └── snapshots/
 ├── assets/                                 # Shared illustrations
 ├── articles/
@@ -108,7 +111,7 @@ cairn/
 | Domain `README.md` and `README.vi.md` | Domain scope, prerequisites, outcomes, lesson table in suggested order, and links to the domain checkpoint. |
 | Lesson `README.md` and `README.vi.md` | Short entry point with objectives, prerequisites, routes to article and lab, commands, and completion criteria. |
 | Lesson `docs/en.md` and `docs/vi.md` | Explanation in depth. Add the pair when derivations, illustrations, or examples warrant a separate article. Put images used by both languages in `docs/assets/`. |
-| Lesson `code/` | Runnable implementation and comparison code. Put tests for that code in `code/tests/` when the lesson calls for checks. |
+| Lesson `code/` | Runnable implementation, comparison code, and lesson tests. Keep small tests beside their implementation and group larger suites in `code/tests/` when useful. |
 | Lesson `notebooks/` | Exploratory work or an interactive narrative. Import reusable implementation from the lesson code where practical. |
 | Lesson `assessment/` | Exercises, quizzes, or a rubric. Use Markdown for human-facing tasks. Add structured quiz data when a tool consumes it. |
 | Lesson `outputs/` | Small, reviewed learning artifacts such as a worked derivation, residual analysis, or a reproducible result summary. |
@@ -127,9 +130,12 @@ For a short lesson, start with the README pair and add folders as needed. The le
 | --- | --- |
 | Domain index | [Domain README template](../templates/domain-readme.md) |
 | Lesson or lab | [Lesson README template](../templates/lesson-readme.md) |
+| Lesson explanation or standalone article | [Knowledge article template](../templates/knowledge-article.md) |
 | Experiment | [Experiment template](../templates/experiment-note.md) |
-| Standalone article | [Article template](../templates/article-export.md) |
+| Reference result | [Reference output template](../templates/reference-output.md) |
+| Learner evidence | [Learning evidence template](../templates/learning-evidence.md) |
+| Publication review | [Article export checklist](../templates/article-export.md) |
 
-Use the [document conventions](conventions.md) and [metadata schema](../schemas/doc-metadata.schema.json) for frontmatter, language editions, and export status. A lesson README defines the outcome and evidence required. The progress ledger records what was actually demonstrated.
+Use the [lesson coverage guide](lesson-coverage.md) to choose the contents for a knowledge area and target depth. Follow the [document conventions](conventions.md) and [metadata schema](../schemas/doc-metadata.schema.json) for frontmatter, language editions, and export status. A lesson README defines the outcome and evidence required. The progress ledger records what was actually demonstrated.
 
 See the [generated domain index](../roadmap/master-domains.md) for every domain name and the [tooling architecture](architecture.md) for how validation, the ledger, and article export fit together.

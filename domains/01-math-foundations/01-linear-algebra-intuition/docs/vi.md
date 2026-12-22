@@ -1,6 +1,34 @@
+---
+kind: article
+id: linear-algebra-intuition-and-projections
+title: Trực giác đại số tuyến tính
+lang: vi
+status: ready
+description: Dùng hình học vector để suy dẫn phép chiếu trực giao rồi kiểm tra kết quả bằng tích vô hướng và bình phương tối thiểu.
+derived_from: ["lesson:01.01"]
+publish: false
+publication:
+  slug: truc-giac-dai-so-tuyen-tinh-va-phep-chieu
+  subtitle: Từ độ dài vector và tích vô hướng đến phép chiếu trực giao
+---
+
 # Trực giác đại số tuyến tính
 
+<!-- cairn:repo-only -->
+
 [English](en.md) · [Bài học và lab](../README.vi.md)
+
+<!-- /cairn:repo-only -->
+
+## Ký hiệu
+
+| Ký hiệu | Cách đọc | Ý nghĩa trong bài |
+| --- | --- | --- |
+| $v$, $u$ | v, u | Vector đầu vào và vector chỉ phương. Cần $u\ne0$ để $u$ sinh ra một đường thẳng. |
+| $t$, $p$, $r$ | t, p, r | Hệ số vô hướng dọc theo $u$, vector hình chiếu $p=tu$ và vector phần dư $r=v-p$. |
+| $u\cdot v$ | tích vô hướng của u và v | Tổng các tích của những tọa độ tương ứng. |
+| $\lVert v\rVert$ | chuẩn của v | Độ dài Euclid, bằng căn bậc hai của tổng bình phương các tọa độ. |
+| $\Longrightarrow$ | suy ra | Điều kiện bên trái dẫn tới kết luận bên phải. |
 
 ## Tọa độ, chuẩn và hướng
 
@@ -30,4 +58,10 @@ Với $v=(3,4)$, lấy ma trận có hai hàng $(1,2)$ và $(-1,1)$. Đầu ra l
 
 ## Kiểm tra phần triển khai
 
-Đọc [mã nguồn](../code/projections.py), rồi chạy các lệnh ở trang bài học. Phần đối chiếu NumPy giải bài toán bình phương tối thiểu với một cột theo cách độc lập với công thức hệ số tự triển khai. Khi so sánh quanh số không, dùng ngưỡng sai số tuyệt đối vì phần dư dấu phẩy động có thể rất nhỏ mà vẫn khác không. Bài demo dùng các số hữu hạn có độ lớn vừa phải và các vector cùng số chiều.
+<!-- cairn:repo-only -->
+
+Đọc [mã nguồn](../code/projections.py), rồi chạy các lệnh ở trang bài học.
+
+<!-- /cairn:repo-only -->
+
+Phần đối chiếu NumPy giải bài toán bình phương tối thiểu với một cột theo cách độc lập với công thức hệ số tự triển khai. Khi so sánh quanh số không, dùng ngưỡng sai số tuyệt đối vì phần dư dấu phẩy động có thể rất nhỏ mà vẫn khác không. Bài demo dùng các số hữu hạn có độ lớn vừa phải và các vector cùng số chiều.

@@ -41,4 +41,4 @@ Sau khi tự dự đoán, hãy đối chiếu với [kết quả mẫu khi biế
 2. Giải thích vì sao đảo thứ tự cho kết quả khác. Tính diện tích và hướng của hình vuông đơn vị sau biến đổi. Dự đoán điều gì xảy ra khi hệ số co giãn theo x bằng không.
 3. Với ma trận tam giác trong bài, suy ra hai trị riêng và kiểm tra một vector riêng khác không cho mỗi trị bằng `Av = λv`. Giải thích vì sao phép quay 90° trong mặt phẳng không có vector riêng thực.
 
-Ghi lại dự đoán, lệnh và kết quả. Bài tiếp theo dự kiến là `01.04 Giải tích cho ML`.
+Ghi lại dự đoán, lệnh và kết quả. Tiếp tục với [01.04 Giải tích cho machine learning](../04-calculus-for-ml/README.vi.md).

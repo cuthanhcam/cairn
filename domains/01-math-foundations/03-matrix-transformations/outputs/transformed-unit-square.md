@@ -1,3 +1,14 @@
+---
+kind: reference
+id: transformed-unit-square
+title: Reference output for the transformed unit square
+lang: en
+status: ready
+description: Compare unit-square vertices and signed areas after composing transformations in different orders and applying a reflection.
+derived_from: ["lesson:01.03"]
+publish: false
+---
+
 # Reference output for the transformed unit square
 
 This is a worked reference for [lesson 01.03](../README.md). Send the unit square's

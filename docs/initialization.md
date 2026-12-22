@@ -26,9 +26,7 @@ Use L2 for supporting concepts and L3 for core methods that the learner should a
 Use L1 for areas being surveyed, L4 for selected production capabilities, and L5 for
 topics with a concrete research objective.
 
-The initialization phase establishes the scope and planning rules. Curriculum authoring,
-roadmap sequencing, selecting the first learning phase, and delivering labs are subsequent
-steps.
+The initialization phase established the scope and planning rules. The [first Learning Path](../learning-paths/01-core-foundations-and-ml.md) now defines the initial sequence and checkpoints.
 
 ## Learner baseline and planning assumptions
 
@@ -46,7 +44,7 @@ steps.
 
 - The [learning overview](learning-overview.md) owns topic coverage and lab ideas.
 - The [roadmap](../ROADMAP.md) defines entry dependencies and parallel branches.
-- The [first Learning Path](../learning-paths/01-core-foundations-and-ml.md) selects the initial learning work and checkpoint.
+- The [first Learning Path](../learning-paths/01-core-foundations-and-ml.md) selects the initial learning work and links the mathematics and classical ML checkpoints.
 - The [repository conventions](conventions.md) and [tooling architecture](architecture.md) define metadata, review, and evidence tracking.
 
 ## Readiness checklist
@@ -60,8 +58,6 @@ steps.
 - [x] Record the learner's background and the decision to start from the foundations.
 - [ ] Record available weekly study time before scheduling the first Learning Plan.
 
-## Readiness for the first lesson
+## Start a study session
 
-The first path has a proposed checkpoint. Confirm one lesson's prerequisites, target depth,
-and lab setup before authoring it. Use early exercises to calibrate pace, then add a calendar
-once the weekly study budget is confirmed.
+Verify the [development environment](../domains/00-setup-and-tooling/01-dev-environment/README.md), then use the first Learning Path to choose a lesson. Use its early exercises to calibrate pace, and save demonstrated work through the [evidence guide](../progress/README.md). Add a calendar once the weekly study budget is confirmed.

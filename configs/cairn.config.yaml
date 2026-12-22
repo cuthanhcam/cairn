@@ -15,6 +15,8 @@ markdown:
     - docs/learning-overview.md
     - docs/learning-overview.vi.md
     - docs/repository-structure.md
+    - learning-paths/01-core-foundations-and-ml.md
+    - learning-paths/01-core-foundations-and-ml.vi.md
 publication:
   required_status: ready
   asset_suffixes: [.png, .jpg, .jpeg, .gif, .webp, .svg]

@@ -19,8 +19,8 @@ Domain IDs are stable. Domains `00`–`19` form the baseline, and `20`–`26` ar
 | Order | Work | Checkpoint evidence |
 | --- | --- | --- |
 | 1. Workspace readiness | Use the necessary parts of `00` for Python, NumPy, Git, and repeatable runs. | Re-run a small exercise from a clean environment and record the command, inputs, and expected result. |
-| 2. Mathematical and statistical foundations | Study vectors, projections, gradients, probability, sampling, and uncertainty in `01`. Practice exploratory analysis and data checks from `20` in parallel. | Explain a derivation, verify a gradient numerically, and use simulation to check a statistical claim. Record assumptions and observed variation. |
-| 3. Classical ML | Use `02` for regression, classification, baselines, and validation. Pull a small experimental-design exercise from `26` and evaluation concepts from `25` when the lab needs them. | Implement a baseline, compare it with a library, justify the split and metric, and report errors and uncertainty on held-out data. |
+| 2. Mathematical and statistical foundations | Study vectors, projections, gradients, probability, sampling, and uncertainty in `01`. Practice exploratory analysis and data checks from `20` in parallel. | [Mathematics checkpoint](domains/01-math-foundations/README.md#mathematics-checkpoint) with a derivation, a numerical check, and a simulation. |
+| 3. Classical ML | Use `02` for regression, classification, baselines, and validation. Pull a small experimental-design exercise from `26` and evaluation concepts from `25` when the lab needs them. | [Classical ML checkpoint](learning-paths/01-core-foundations-and-ml.md#classical-ml-checkpoint) with a tested baseline and a held-out evaluation. |
 | 4. Review and choose a branch | Review what can be explained, implemented, and evaluated independently. Choose an extension based on the evidence and interests that emerge. | Link the derivation, runnable code, tests, and evaluation report to the relevant lesson IDs. |
 
 The initial goal is L2 for supporting theory and L3 for selected implementations and evaluations. Set the study calendar after confirming weekly availability.
