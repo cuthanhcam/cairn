@@ -21,7 +21,9 @@ For example, [01.03 Matrix transformations](../domains/01-math-foundations/03-ma
 | L4 Engineering | Design or integrate a solution under stated constraints. Show measured behavior and explain operational trade-offs and relevant failures. |
 | L5 Research | Investigate a specific question with a reproducible comparison. Report the result, variability or uncertainty where relevant, and limits on the conclusion. |
 
-Review the evidence required by the target depth before marking the document `ready`. A reference solution or successful lab run checks the material. Record a learner's achieved depth separately with evidence they produced.
+For a stochastic lab, record the seed, sample size, and expected variation or comparison rule. Where possible, test a deterministic case as well so implementation errors are easier to diagnose.
+
+Review the evidence required by the target depth before marking the document `ready`. A reference solution or successful lab run checks the material. Record a learner's achieved depth with [evidence they produced](../progress/README.md).
 
 ## Adapt the article to the knowledge area
 

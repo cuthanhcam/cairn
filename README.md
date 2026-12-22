@@ -4,10 +4,15 @@ A personal AI learning and research project, from mathematical foundations to pr
 
 ## Start here
 
+- **Run the setup check** ([English](domains/00-setup-and-tooling/01-dev-environment/README.md) · [Tiếng Việt](domains/00-setup-and-tooling/01-dev-environment/README.vi.md)) to verify the checkout and Python environment.
+- **Follow the first learning path** ([English](learning-paths/01-core-foundations-and-ml.md) · [Tiếng Việt](learning-paths/01-core-foundations-and-ml.vi.md)) for the available lessons and the mathematics and classical ML checkpoints.
+- **Record learning evidence** using the [progress guide](progress/README.md). View demonstrated work in the [ledger](progress/ledger.md).
+
+## Curriculum and roadmap
+
 - **Roadmap** ([English](ROADMAP.md) · [Tiếng Việt](ROADMAP.vi.md)) maps the first learning path, entry dependencies, and parallel branches.
 - **Learning overview** ([English](docs/learning-overview.md) · [Tiếng Việt](docs/learning-overview.vi.md)) details the proposed 27-domain scope, lesson blocks, and labs.
-- **First learning path** ([English](learning-paths/01-core-foundations-and-ml.md) · [Tiếng Việt](learning-paths/01-core-foundations-and-ml.vi.md)) defines the starting work and its evidence.
-- The [progress ledger](progress/ledger.md) records demonstrated learning with links to evidence.
+- **Mathematical foundations** ([English](domains/01-math-foundations/README.md) · [Tiếng Việt](domains/01-math-foundations/README.vi.md)) shows the available math lessons and the next planned work.
 
 See the [project instructions](instruction.md) for learning principles and the
 [initialization plan](docs/initialization.md) for readiness decisions.
@@ -23,8 +28,11 @@ uv sync --locked
 uv run --locked python -m scripts.validate_repo
 uv run --locked python -m scripts.sync_roadmap --check
 uv run --locked python -m scripts.build_ledger --check
+uv run --locked python -m pytest
 uv run --locked python -m scripts.export_articles
 ```
+
+The pytest command runs repository checks and lesson tests. For a lesson-specific check, use the lab command in that lesson's README.
 
 The export command previews a local Markdown bundle. Use `--write` from a committed,
 clean checkout when preparing a bundle. Make shortcuts are available when GNU Make is installed.
