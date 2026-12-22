@@ -19,6 +19,8 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 4. [01.03 Matrix transformations](../domains/01-math-foundations/03-matrix-transformations/README.md). Predict transformed points, verify the order, and connect determinants to area.
 
-Next is `01.04 Calculus for ML`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
+5. [01.04 Calculus for machine learning](../domains/01-math-foundations/04-calculus-for-ml/README.md). Check a regression gradient and compare two learning rates.
+
+Next is `01.05 Chain rule and automatic differentiation`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
 
 The first checkpoint combines a correct derivation, a tested implementation, and an evaluation on held-out data with an explanation of uncertainty.

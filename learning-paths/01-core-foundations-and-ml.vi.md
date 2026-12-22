@@ -19,6 +19,8 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 4. [01.03 Phép biến đổi ma trận](../domains/01-math-foundations/03-matrix-transformations/README.vi.md). Dự đoán ảnh của các điểm, kiểm tra thứ tự biến đổi và liên hệ định thức với diện tích.
 
-Tiếp theo là `01.04 Giải tích cho ML`. Lộ trình sau đó sẽ dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ và domain 02 cho baseline hồi quy và phân loại.
+5. [01.04 Giải tích cho machine learning](../domains/01-math-foundations/04-calculus-for-ml/README.vi.md). Kiểm tra gradient hồi quy và so sánh hai learning rate.
+
+Tiếp theo là `01.05 Quy tắc dây chuyền và vi phân tự động`. Lộ trình sau đó sẽ dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ và domain 02 cho baseline hồi quy và phân loại.
 
 Checkpoint đầu tiên gồm một phép suy dẫn đúng, phần triển khai có kiểm thử và đánh giá trên dữ liệu giữ lại kèm giải thích độ bất định.

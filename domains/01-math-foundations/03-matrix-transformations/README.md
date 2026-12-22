@@ -47,4 +47,4 @@ After making your prediction, compare it with the [unit-square reference output]
 2. Explain the different results when reversing the order. Calculate the area and orientation of the transformed unit square. Predict what changes when the x scaling factor becomes zero.
 3. For the triangular matrix in the article, derive its two eigenvalues and verify one nonzero eigenvector for each using `Av = λv`. Explain what happens when a real plane is rotated by 90° and you look for real eigenvectors.
 
-Record the predictions, commands, and results. The next planned lesson is `01.04 Calculus for ML`.
+Record the predictions, commands, and results. Continue with [01.04 Calculus for machine learning](../04-calculus-for-ml/README.md).
