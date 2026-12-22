@@ -39,6 +39,7 @@ cairn/
 ├── docs/
 │   ├── initialization.md
 │   ├── learning-overview.md / learning-overview.vi.md
+│   ├── lesson-coverage.md
 │   ├── repository-structure.md
 │   ├── conventions.md
 │   └── architecture.md
@@ -127,9 +128,11 @@ For a short lesson, start with the README pair and add folders as needed. The le
 | --- | --- |
 | Domain index | [Domain README template](../templates/domain-readme.md) |
 | Lesson or lab | [Lesson README template](../templates/lesson-readme.md) |
+| Lesson explanation or standalone article | [Knowledge article template](../templates/knowledge-article.md) |
 | Experiment | [Experiment template](../templates/experiment-note.md) |
-| Standalone article | [Article template](../templates/article-export.md) |
+| Reference result | [Reference output template](../templates/reference-output.md) |
+| Publication review | [Article export checklist](../templates/article-export.md) |
 
-Use the [document conventions](conventions.md) and [metadata schema](../schemas/doc-metadata.schema.json) for frontmatter, language editions, and export status. A lesson README defines the outcome and evidence required. The progress ledger records what was actually demonstrated.
+Use the [lesson coverage guide](lesson-coverage.md) to choose the contents for a knowledge area and target depth. Follow the [document conventions](conventions.md) and [metadata schema](../schemas/doc-metadata.schema.json) for frontmatter, language editions, and export status. A lesson README defines the outcome and evidence required. The progress ledger records what was actually demonstrated.
 
 See the [generated domain index](../roadmap/master-domains.md) for every domain name and the [tooling architecture](architecture.md) for how validation, the ledger, and article export fit together.

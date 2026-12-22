@@ -261,6 +261,9 @@ Prefer Python for AI and ML experimentation, while remaining technology-agnostic
 
 Use clear, structured, and technically precise documentation.
 
+Follow the [lesson coverage and authoring guide](docs/lesson-coverage.md) to set the scope,
+choose an article structure, and explain notation in learning materials.
+
 Prefer English for repository documentation, technical artifacts, source code, identifiers, and formal research notes.
 
 Provide a Vietnamese counterpart by default for core learning content, including the

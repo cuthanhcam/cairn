@@ -17,7 +17,7 @@ publish: false
 
 ## Learning outcomes
 
-Name the capabilities the learner will demonstrate.
+Name the observable capabilities the learner will demonstrate. Use the target depth to decide the evidence each outcome requires.
 
 ## Prerequisites
 
@@ -25,11 +25,11 @@ Link to the relevant lesson entries. Record required depths in YAML.
 
 ## Explanation and lab
 
-Link to the explanatory article and state the working directory, dependency setup, command, and expected result.
+Link to the explanation and point to the appropriate practice for each outcome. State the working directory, dependency setup, command, and expected result for a runnable lab.
 
 ## Verification
 
-State test cases or acceptance criteria. Record learner-produced evidence separately in the progress ledger.
+State the test cases or acceptance criteria for each outcome. Include a relevant boundary case when it helps reveal an error. Record learner-produced evidence separately in the progress ledger.
 
 ## Reference output
 
