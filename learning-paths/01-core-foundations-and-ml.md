@@ -23,6 +23,14 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 6. [01.05 Chain rule and automatic differentiation](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.md). Build and check a backward pass for a shared computation.
 
-Next is `01.06 Probability and distributions`. Later work draws on domain 20 for small data checks and domain 02 for regression and classification baselines.
+Next is `01.06 Probability and distributions`, followed by `01.07 Bayes' theorem`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
 
-The first checkpoint combines a correct derivation, a tested implementation, and an evaluation on held-out data with an explanation of uncertainty.
+## Mathematics checkpoint
+
+Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mathematics-checkpoint). Bring a derivation, a numerical check, and a simulation that explains sampling variation.
+
+## Classical ML checkpoint
+
+1. Implement a regression baseline and compare it with a library implementation on the same inputs.
+2. Justify the data split and metric. Report errors on held-out data and explain what the evaluation supports about generalization and uncertainty.
+3. Save the runnable comparison, tests, and evaluation summary as [learning evidence](../progress/README.md).

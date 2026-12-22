@@ -19,6 +19,7 @@
       "format": "date"
     },
     "achieved_depth": {
+      "description": "Depth demonstrated by the learner's evidence.",
       "enum": [
         "L1",
         "L2",
@@ -50,6 +51,7 @@
             "pattern": "\\S"
           },
           "path": {
+            "description": "Repository-relative path to a reviewed evidence artifact.",
             "type": "string",
             "minLength": 1,
             "pattern": "\\S"

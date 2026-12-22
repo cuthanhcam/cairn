@@ -19,8 +19,8 @@ Mã domain được giữ cố định. Các domain `00`–`19` tạo thành khu
 | Thứ tự | Việc thực hiện | Bằng chứng tại checkpoint |
 | --- | --- | --- |
 | 1. Sẵn sàng làm bài | Dùng các phần cần thiết của `00` về Python, NumPy, Git và cách tái lập phiên chạy. | Chạy lại một bài tập nhỏ trong môi trường sạch. Ghi lệnh, đầu vào và kết quả mong đợi. |
-| 2. Toán và thống kê nền tảng | Học vector, phép chiếu, gradient, xác suất, lấy mẫu và độ bất định từ `01`. Làm phân tích khám phá và kiểm tra dữ liệu từ `20` song song. | Giải thích một phép suy dẫn, kiểm tra gradient bằng tính toán số, dùng mô phỏng để kiểm chứng một nhận định thống kê và ghi lại giả định cùng mức biến thiên quan sát được. |
-| 3. ML cổ điển | Học hồi quy, phân loại, baseline và xác thực trong `02`. Lấy một bài tập thiết kế thực nghiệm từ `26` và các khái niệm đánh giá từ `25` khi lab cần. | Triển khai baseline, đối chiếu với thư viện, giải thích cách chia dữ liệu và chỉ số, rồi báo cáo lỗi và độ bất định trên dữ liệu giữ lại. |
+| 2. Toán và thống kê nền tảng | Học vector, phép chiếu, gradient, xác suất, lấy mẫu và độ bất định từ `01`. Làm phân tích khám phá và kiểm tra dữ liệu từ `20` song song. | [Checkpoint toán](domains/01-math-foundations/README.vi.md#checkpoint-toán) gồm một phép suy dẫn, một phép kiểm tra số và một mô phỏng. |
+| 3. ML cổ điển | Học hồi quy, phân loại, baseline và xác thực trong `02`. Lấy một bài tập thiết kế thực nghiệm từ `26` và các khái niệm đánh giá từ `25` khi lab cần. | [Checkpoint ML cổ điển](learning-paths/01-core-foundations-and-ml.vi.md#checkpoint-ml-cổ-điển) gồm baseline có kiểm thử và đánh giá trên dữ liệu giữ lại. |
 | 4. Rà lại và chọn nhánh học | Xem lại phần nào có thể tự giải thích, triển khai và đánh giá. Chọn hướng đi sâu theo bằng chứng và mối quan tâm sau khi thực hành. | Gắn phép suy dẫn, code chạy được, kiểm thử và báo cáo đánh giá với mã bài tương ứng. |
 
 Mục tiêu ban đầu là L2 cho lý thuyết hỗ trợ và L3 cho các phần triển khai và đánh giá được chọn. Chốt lịch học sau khi xác nhận thời lượng hằng tuần.
