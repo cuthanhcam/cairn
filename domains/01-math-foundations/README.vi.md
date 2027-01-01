@@ -24,6 +24,7 @@ Xây nền toán để giải thích, triển khai và đánh giá các phương
 | 01.06 | [Xác suất và các phân phối](06-probability-and-distributions/README.vi.md) | Suy dẫn phân phối nhị thức và giải thích biến thiên do lấy mẫu bằng mô phỏng lặp lại. |
 | 01.07 | [Định lý Bayes](07-bayes-theorem/README.vi.md) | Suy dẫn xác suất hậu nghiệm và kiểm chứng ảnh hưởng của tỷ lệ nền. |
 | 01.15 | [Thống kê cho machine learning](15-statistics-for-ml/README.vi.md) | Đo biến thiên mẫu và giải thích độ bao phủ của khoảng tin cậy cho trung bình. |
+| 01.17 | [Hệ phương trình tuyến tính và bình phương tối thiểu](17-linear-systems/README.vi.md) | Khớp đường thẳng bằng phép khử và kiểm tra phần dư trực giao với các cột thiết kế. |
 
 Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md).
 
@@ -33,8 +34,7 @@ Bảng ghi thứ tự học đề xuất. Mã bài giữ nguyên khi thứ tự 
 
 | Khi nào | Mã bài và chủ đề | Năng lực cần đạt |
 | --- | --- | --- |
-| Tiếp theo | 01.17 Hệ phương trình tuyến tính | Liên hệ bình phương tối thiểu với phép chiếu và giải một bài toán hồi quy nhỏ. |
-| Trước khi so sánh các cách giải hồi quy | 01.08 Tối ưu hóa | Giải thích tác động của thang đo và kích thước bước đến cập nhật gradient trên bài toán nhỏ. |
+| Tiếp theo | 01.08 Tối ưu hóa | Giải thích tác động của thang đo và kích thước bước đến cập nhật gradient trên bài toán nhỏ. |
 | Khi lab sau cần | 01.16 Phương pháp lấy mẫu, 01.13 Ổn định số, 01.09 Lý thuyết thông tin, 01.10 Giảm chiều, 01.11 Phân rã giá trị kỳ dị | Mở rộng kiến thức nền với phương pháp Monte Carlo, chẩn đoán sai số số học, diễn giải cross-entropy hoặc giải thích PCA và xấp xỉ hạng thấp. |
 
 ## Checkpoint toán

@@ -29,7 +29,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 9. [01.15 Statistics for machine learning](../domains/01-math-foundations/15-statistics-for-ml/README.md). Compare confidence interval width and coverage under a known sampling model.
 
-Next is `01.17 Linear systems`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+10. [01.17 Linear systems and least squares](../domains/01-math-foundations/17-linear-systems/README.md). Fit a line using elimination and verify its residual is orthogonal to both design columns.
+
+Next is `01.08 Optimization`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
 
 ## Mathematics checkpoint
 

@@ -46,4 +46,4 @@ Compare the runs with the [confidence interval coverage table](outputs/mean-inte
 2. Repeat the lab at two sample sizes and a second seed. Compare width and coverage separately. Explain what can fluctuate when the model and confidence level are fixed.
 3. Explain why correlated runs would affect the standard error and name one practical assumption to verify before interpreting an ML evaluation.
 
-The next planned lesson in the first path is `01.17 Linear systems`.
+Continue with [01.17 Linear systems and least squares](../17-linear-systems/README.md).

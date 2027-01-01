@@ -25,6 +25,7 @@ Develop the mathematics needed to explain, implement, and evaluate machine learn
 | 01.06 | [Probability and distributions](06-probability-and-distributions/README.md) | Derive a binomial distribution and use repeated runs to explain sampling variation. |
 | 01.07 | [Bayes' theorem](07-bayes-theorem/README.md) | Derive a posterior and verify how the base rate changes its value. |
 | 01.15 | [Statistics for machine learning](15-statistics-for-ml/README.md) | Measure sampling variation and explain the coverage of a confidence interval for a mean. |
+| 01.17 | [Linear systems and least squares](17-linear-systems/README.md) | Fit a line by elimination and verify that its residual is orthogonal to the design columns. |
 
 Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md).
 
@@ -34,8 +35,7 @@ The table gives the suggested study order. Lesson IDs stay fixed when the order 
 
 | When | Lesson IDs and topics | Intended capability |
 | --- | --- | --- |
-| Next | 01.17 Linear systems | Relate least squares to projections and solve a small regression problem. |
-| Before comparing regression solvers | 01.08 Optimization | Explain how scaling and step size affect gradient updates on a small problem. |
+| Next | 01.08 Optimization | Explain how scaling and step size affect gradient updates on a small problem. |
 | When a later lab needs them | 01.16 Sampling methods, 01.13 Numerical stability, 01.09 Information theory, 01.10 Dimensionality reduction, 01.11 Singular value decomposition | Extend the core with Monte Carlo methods, diagnose numerical errors, interpret cross-entropy, or explain PCA and low-rank approximations. |
 
 ## Mathematics checkpoint

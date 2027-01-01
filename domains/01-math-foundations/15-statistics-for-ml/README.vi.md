@@ -40,4 +40,4 @@ Hai lần chạy với seed 2027 cho độ rộng khoảng `12.3959` và `3.9199
 2. Chạy lab ở hai cỡ mẫu và thêm một seed. So sánh riêng độ rộng và độ bao phủ. Giải thích đại lượng nào có thể dao động khi mô hình và mức tin cậy giữ nguyên.
 3. Giải thích vì sao các lần chạy tương quan ảnh hưởng đến sai số chuẩn. Nêu một giả định cần kiểm tra trước khi diễn giải kết quả đánh giá ML.
 
-Bài tiếp theo dự kiến trong lộ trình đầu tiên là `01.17 Hệ phương trình tuyến tính`.
+Tiếp tục với [01.17 Hệ phương trình tuyến tính và bình phương tối thiểu](../17-linear-systems/README.vi.md).
