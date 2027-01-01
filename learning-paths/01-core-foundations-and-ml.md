@@ -25,7 +25,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 7. [01.06 Probability and distributions](../domains/01-math-foundations/06-probability-and-distributions/README.md). Compare exact binomial probabilities and moments with repeated simulation.
 
-Next is `01.07 Bayes' theorem`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+8. [01.07 Bayes' theorem](../domains/01-math-foundations/07-bayes-theorem/README.md). Compute a posterior using the sensor's alert rates and the population's defect rate.
+
+Next is `01.15 Statistics for ML`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
 
 ## Mathematics checkpoint
 

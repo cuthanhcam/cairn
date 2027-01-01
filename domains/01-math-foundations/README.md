@@ -23,6 +23,7 @@ Develop the mathematics needed to explain, implement, and evaluate machine learn
 | 01.04 | [Calculus for machine learning](04-calculus-for-ml/README.md) | Derive and check a regression gradient, then verify the effect of step size. |
 | 01.05 | [Chain rule and automatic differentiation](05-chain-rule-and-autodiff/README.md) | Trace shared gradient paths and implement a scalar backward pass. |
 | 01.06 | [Probability and distributions](06-probability-and-distributions/README.md) | Derive a binomial distribution and use repeated runs to explain sampling variation. |
+| 01.07 | [Bayes' theorem](07-bayes-theorem/README.md) | Derive a posterior and verify how the base rate changes its value. |
 
 Start with a working [development environment](../00-setup-and-tooling/01-dev-environment/README.md).
 
@@ -32,8 +33,7 @@ The table gives the suggested study order. Lesson IDs stay fixed when the order 
 
 | When | Lesson IDs and topics | Intended capability |
 | --- | --- | --- |
-| Next | 01.07 Bayes' theorem | Compute conditional probabilities and explain how the base rate affects a posterior. |
-| Before the first regression evaluation | 01.15 Statistics for ML | Use sampling variability and uncertainty to explain what an estimate can support. |
+| Next | 01.15 Statistics for ML | Use sampling variability and uncertainty to explain what an estimate can support before the first regression evaluation. |
 | Before implementing or comparing regression solvers | 01.17 Linear systems, 01.08 Optimization | Relate least squares to projections and compare solutions or gradient updates on a small problem. |
 | When a later lab needs them | 01.16 Sampling methods, 01.13 Numerical stability, 01.09 Information theory, 01.10 Dimensionality reduction, 01.11 Singular value decomposition | Extend the core with Monte Carlo methods, diagnose numerical errors, interpret cross-entropy, or explain PCA and low-rank approximations. |
 

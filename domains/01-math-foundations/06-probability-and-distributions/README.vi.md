@@ -40,4 +40,4 @@ Kỳ vọng lý thuyết là `1.0` và phương sai là `0.75`. Mô phỏng mặ
 2. Mô phỏng với hai số lượng lô và ít nhất hai seed. Ghi trung bình rồi giải thích sai số chuẩn theo mô hình phụ thuộc vào số lô thế nào.
 3. Thay `p` bằng `0` và `1`. Dự đoán bảng tần số trước khi chạy. Giải thích điều gì thay đổi nếu các phép thử cùng chịu tác động của một nguyên nhân.
 
-Bài tiếp theo dự kiến là `01.07 Định lý Bayes`.
+Tiếp tục với [01.07 Định lý Bayes](../07-bayes-theorem/README.vi.md).

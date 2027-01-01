@@ -25,7 +25,9 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 7. [01.06 Xác suất và các phân phối](../domains/01-math-foundations/06-probability-and-distributions/README.vi.md). So sánh xác suất và các moment của phân phối nhị thức với mô phỏng lặp lại.
 
-Tiếp theo là `01.07 Định lý Bayes`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
+8. [01.07 Định lý Bayes](../domains/01-math-foundations/07-bayes-theorem/README.vi.md). Tính xác suất hậu nghiệm từ tỷ lệ báo cờ của cảm biến và tỷ lệ lỗi của quần thể.
+
+Tiếp theo là `01.15 Thống kê cho ML`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
 
 ## Checkpoint toán
 

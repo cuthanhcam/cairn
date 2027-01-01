@@ -46,4 +46,4 @@ Compare your results with the [counts and variation reference](outputs/binomial-
 2. Run two batch counts and at least two seeds. Record the means and explain how the model standard error depends on the batch count.
 3. Change `p` to `0` and `1`. Predict the histograms before running the simulation. Explain what changes if the trials share a common cause.
 
-The next planned lesson is `01.07 Bayes' theorem`.
+Continue with [01.07 Bayes' theorem](../07-bayes-theorem/README.md).
