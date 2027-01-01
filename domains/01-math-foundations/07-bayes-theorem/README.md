@@ -45,4 +45,4 @@ Compare your derivation with the [quality alert reference table](outputs/alert-p
 2. Change the base rate to 10%, predict the result using counts, and verify it against Python. Explain why alert rates alone leave the posterior undetermined.
 3. Set both alert rates to `0.35`, then set both to `0`. Explain the meaning of the result or error in each case.
 
-Next in the first path is `01.15 Statistics for ML`.
+Continue with [01.15 Statistics for machine learning](../15-statistics-for-ml/README.md) in the first path.

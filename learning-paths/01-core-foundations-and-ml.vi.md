@@ -27,11 +27,13 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 8. [01.07 Định lý Bayes](../domains/01-math-foundations/07-bayes-theorem/README.vi.md). Tính xác suất hậu nghiệm từ tỷ lệ báo cờ của cảm biến và tỷ lệ lỗi của quần thể.
 
-Tiếp theo là `01.15 Thống kê cho ML`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
+9. [01.15 Thống kê cho machine learning](../domains/01-math-foundations/15-statistics-for-ml/README.vi.md). So sánh độ rộng và độ bao phủ của khoảng tin cậy với mô hình lấy mẫu đã biết.
+
+Tiếp theo là `01.17 Hệ phương trình tuyến tính`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
 
 ## Checkpoint toán
 
-Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.vi.md#checkpoint-toán). Chuẩn bị một phép suy dẫn, một phép kiểm tra số và một mô phỏng giải thích biến thiên do lấy mẫu.
+Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.vi.md#checkpoint-toán). Chuẩn bị một phép suy dẫn, một phép kiểm tra số và các mô phỏng giải thích biến thiên do lấy mẫu và độ bao phủ của khoảng tin cậy.
 
 ## Checkpoint ML cổ điển
 

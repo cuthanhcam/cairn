@@ -39,4 +39,4 @@ Hai lần chạy cho xác suất hậu nghiệm khoảng `0.186722` và `0.55555
 2. Đổi tỷ lệ nền lên 10%, dự đoán kết quả bằng bảng đếm rồi kiểm tra với Python. Giải thích vì sao chỉ biết hai tỷ lệ báo cờ thì chưa đủ để tính hậu nghiệm.
 3. Đặt cả hai tỷ lệ báo cờ là `0.35`, sau đó đặt cả hai là `0`. Giải thích kết quả hoặc lỗi trong từng trường hợp.
 
-Tiếp theo trong lộ trình đầu tiên là `01.15 Thống kê cho ML`.
+Trong lộ trình đầu tiên, tiếp tục với [01.15 Thống kê cho machine learning](../15-statistics-for-ml/README.vi.md).

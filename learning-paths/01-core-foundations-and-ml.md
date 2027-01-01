@@ -27,11 +27,13 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 8. [01.07 Bayes' theorem](../domains/01-math-foundations/07-bayes-theorem/README.md). Compute a posterior using the sensor's alert rates and the population's defect rate.
 
-Next is `01.15 Statistics for ML`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+9. [01.15 Statistics for machine learning](../domains/01-math-foundations/15-statistics-for-ml/README.md). Compare confidence interval width and coverage under a known sampling model.
+
+Next is `01.17 Linear systems`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
 
 ## Mathematics checkpoint
 
-Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mathematics-checkpoint). Bring a derivation, a numerical check, and a simulation that explains sampling variation.
+Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mathematics-checkpoint). Bring a derivation, a numerical check, and simulations that explain sampling variation and confidence interval coverage.
 
 ## Classical ML checkpoint
 
