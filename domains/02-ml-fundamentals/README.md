@@ -16,7 +16,8 @@ Build and evaluate classical models. Start with problem framing, a baseline, and
 | ID | Lesson | Outcome |
 | --- | --- | --- |
 | 02.01 | [What is machine learning](01-what-is-machine-learning/README.md) | Define a prediction task and measure a baseline on later observations. |
+| 02.02 | [Linear regression](02-linear-regression/README.md) | Fit a line, check the coefficients with a library, and compare held-out errors with the baseline. |
 
-Next is `02.02 Linear regression`. Then study `02.03 Logistic regression` to connect classification with scores and thresholds.
+Next is `02.03 Logistic regression`, which connects classification with predicted probabilities and decision thresholds.
 
 See the [classical ML checkpoint](../../learning-paths/01-core-foundations-and-ml.md#classical-ml-checkpoint) for the evidence expected from the first model comparison.

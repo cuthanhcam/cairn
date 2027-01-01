@@ -35,7 +35,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 12. [02.01 What is machine learning](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.md). Fit a constant baseline and score it on later jobs.
 
-Next is `02.02 Linear regression`. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
+13. [02.02 Linear regression](../domains/02-ml-fundamentals/02-linear-regression/README.md). Fit a line on the same training data, check it with a library, and compare both models on the holdout.
+
+Next is `02.03 Logistic regression`. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
 
 ## Mathematics checkpoint
 
@@ -43,6 +45,6 @@ Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mat
 
 ## Classical ML checkpoint
 
-1. Implement a regression baseline and compare it with a library implementation on the same inputs.
+1. Fit a constant baseline and a regression model. Verify the regression coefficients with a library on the same training data.
 2. Justify the data split and metric. Report errors on held-out data and explain what the evaluation supports about generalization and uncertainty.
 3. Save the runnable comparison, tests, and evaluation summary as [learning evidence](../progress/README.md).

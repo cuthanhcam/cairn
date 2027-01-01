@@ -44,4 +44,4 @@ Use the [held-out error table](outputs/runtime-baseline.md) to check your calcul
 2. Calculate the training mean and the absolute error for job 9 by hand. Explain why the baseline stays fixed when a held-out observation changes.
 3. Run the baseline, find the job with the largest absolute error, and explain why chronological evaluation matches the task.
 
-The next planned lesson is `02.02 Linear regression`.
+Continue with [02.02 Linear regression](../02-linear-regression/README.md) on the same data split.

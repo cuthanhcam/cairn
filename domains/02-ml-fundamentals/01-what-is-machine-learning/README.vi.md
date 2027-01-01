@@ -38,4 +38,4 @@ Dùng [bảng sai số trên tập giữ lại](outputs/runtime-baseline.md) đ�
 2. Tính trung bình tập train và sai số tuyệt đối của tác vụ 9 bằng tay. Giải thích vì sao baseline giữ nguyên khi thay một quan sát trong tập giữ lại.
 3. Chạy baseline, tìm tác vụ có sai số tuyệt đối lớn nhất và giải thích vì sao đánh giá theo thứ tự thời gian phù hợp với bài toán.
 
-Bài tiếp theo dự kiến là `02.02 Hồi quy tuyến tính`.
+Tiếp tục với [02.02 Hồi quy tuyến tính](../02-linear-regression/README.vi.md) trên cùng cách chia dữ liệu.

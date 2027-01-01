@@ -35,7 +35,9 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 12. [02.01 Machine learning là gì](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.vi.md). Khớp baseline hằng số rồi đo sai số trên các tác vụ đến sau.
 
-Tiếp theo là `02.02 Hồi quy tuyến tính`. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
+13. [02.02 Hồi quy tuyến tính](../domains/02-ml-fundamentals/02-linear-regression/README.vi.md). Khớp đường thẳng trên cùng tập train, kiểm tra bằng thư viện và đối chiếu hai mô hình trên tập giữ lại.
+
+Tiếp theo là `02.03 Hồi quy logistic`. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
 
 ## Checkpoint toán
 
@@ -43,6 +45,6 @@ Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.
 
 ## Checkpoint ML cổ điển
 
-1. Triển khai một baseline hồi quy rồi đối chiếu với thư viện trên cùng đầu vào.
+1. Khớp baseline hằng số và mô hình hồi quy. Kiểm tra hệ số hồi quy bằng thư viện trên cùng tập train.
 2. Giải thích cách chia dữ liệu và chọn chỉ số. Báo cáo lỗi trên dữ liệu giữ lại, rồi giải thích phép đánh giá cho phép kết luận gì về khả năng khái quát và độ bất định.
 3. Lưu phần đối chiếu có thể chạy lại, kiểm thử và tóm tắt đánh giá dưới dạng [bằng chứng học tập](../progress/README.md).
