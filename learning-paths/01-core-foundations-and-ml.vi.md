@@ -31,7 +31,9 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 10. [01.17 Hệ phương trình tuyến tính và bình phương tối thiểu](../domains/01-math-foundations/17-linear-systems/README.vi.md). Khớp đường thẳng bằng phép khử và kiểm tra phần dư trực giao với cả hai cột thiết kế.
 
-Tiếp theo là `01.08 Tối ưu hóa`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
+11. [01.08 Tối ưu hóa bằng gradient descent](../domains/01-math-foundations/08-optimization/README.vi.md). Đối chiếu các bước lặp với nghiệm trực tiếp và kiểm chứng đổi thang đo làm thay đổi learning rate ổn định thế nào.
+
+Tiếp theo là `02.01 Machine learning là gì`. Xác định bài toán dự đoán, baseline và cách chia tập giữ lại. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
 
 ## Checkpoint toán
 

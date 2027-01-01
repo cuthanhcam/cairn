@@ -38,4 +38,4 @@ Xem [bảng nghiệm và phần dư](outputs/line-fit-reference.md) và [dữ li
 2. Giải hệ có các hàng `(0, 2)` và `(1, 3)` với vế phải `(4, 8)`. Giải thích việc đổi hàng.
 3. Thay đặc trưng bằng một giá trị cố định. Giải thích tổ hợp hệ số nào vẫn xác định được và tái hiện trường hợp hệ suy biến.
 
-Tiếp theo trong lộ trình đầu tiên là `01.08 Tối ưu hóa`.
+Tiếp tục với [01.08 Tối ưu hóa bằng gradient descent](../08-optimization/README.vi.md) và dùng nghiệm trực tiếp làm mốc đối chiếu.

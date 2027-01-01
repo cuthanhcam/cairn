@@ -46,4 +46,4 @@ See the [fit and residual reference](outputs/line-fit-reference.md) and the [sha
 2. Solve the system with rows `(0, 2)` and `(1, 3)` and right-hand side `(4, 8)`. Explain the row swap.
 3. Replace the feature values with a constant. Explain which combination of the coefficients can still be identified and reproduce the singular-system result.
 
-Next in the first path is `01.08 Optimization`.
+Continue with [01.08 Optimization with gradient descent](../08-optimization/README.md) and use the direct fit as a reference.

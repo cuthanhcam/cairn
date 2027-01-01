@@ -31,7 +31,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 10. [01.17 Linear systems and least squares](../domains/01-math-foundations/17-linear-systems/README.md). Fit a line using elimination and verify its residual is orthogonal to both design columns.
 
-Next is `01.08 Optimization`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+11. [01.08 Optimization with gradient descent](../domains/01-math-foundations/08-optimization/README.md). Compare repeated updates against the direct fit and verify how feature rescaling changes the stable learning rate.
+
+Next is `02.01 What is machine learning`. Frame a prediction task, a baseline, and a held-out split. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
 
 ## Mathematics checkpoint
 
