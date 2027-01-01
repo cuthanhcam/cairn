@@ -23,14 +23,28 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 6. [01.05 Chain rule and automatic differentiation](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.md). Build and check a backward pass for a shared computation.
 
-Next is `01.06 Probability and distributions`, followed by `01.07 Bayes' theorem`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+7. [01.06 Probability and distributions](../domains/01-math-foundations/06-probability-and-distributions/README.md). Compare exact binomial probabilities and moments with repeated simulation.
+
+8. [01.07 Bayes' theorem](../domains/01-math-foundations/07-bayes-theorem/README.md). Compute a posterior using the sensor's alert rates and the population's defect rate.
+
+9. [01.15 Statistics for machine learning](../domains/01-math-foundations/15-statistics-for-ml/README.md). Compare confidence interval width and coverage under a known sampling model.
+
+10. [01.17 Linear systems and least squares](../domains/01-math-foundations/17-linear-systems/README.md). Fit a line using elimination and verify its residual is orthogonal to both design columns.
+
+11. [01.08 Optimization with gradient descent](../domains/01-math-foundations/08-optimization/README.md). Compare repeated updates against the direct fit and verify how feature rescaling changes the stable learning rate.
+
+12. [02.01 What is machine learning](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.md). Fit a constant baseline and score it on later jobs.
+
+13. [02.02 Linear regression](../domains/02-ml-fundamentals/02-linear-regression/README.md). Fit a line on the same training data, check it with a library, and compare both models on the holdout.
+
+Next is `02.03 Logistic regression`. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
 
 ## Mathematics checkpoint
 
-Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mathematics-checkpoint). Bring a derivation, a numerical check, and a simulation that explains sampling variation.
+Complete the [domain 01 checkpoint](../domains/01-math-foundations/README.md#mathematics-checkpoint). Bring a derivation, a numerical check, and simulations that explain sampling variation and confidence interval coverage.
 
 ## Classical ML checkpoint
 
-1. Implement a regression baseline and compare it with a library implementation on the same inputs.
+1. Fit a constant baseline and a regression model. Verify the regression coefficients with a library on the same training data.
 2. Justify the data split and metric. Report errors on held-out data and explain what the evaluation supports about generalization and uncertainty.
 3. Save the runnable comparison, tests, and evaluation summary as [learning evidence](../progress/README.md).

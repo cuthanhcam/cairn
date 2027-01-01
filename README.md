@@ -13,6 +13,7 @@ A personal AI learning and research project, from mathematical foundations to pr
 - **Roadmap** ([English](ROADMAP.md) · [Tiếng Việt](ROADMAP.vi.md)) maps the first learning path, entry dependencies, and parallel branches.
 - **Learning overview** ([English](docs/learning-overview.md) · [Tiếng Việt](docs/learning-overview.vi.md)) details the proposed 27-domain scope, lesson blocks, and labs.
 - **Mathematical foundations** ([English](domains/01-math-foundations/README.md) · [Tiếng Việt](domains/01-math-foundations/README.vi.md)) shows the available math lessons and the next planned work.
+- **Machine learning fundamentals** ([English](domains/02-ml-fundamentals/README.md) · [Tiếng Việt](domains/02-ml-fundamentals/README.vi.md)) starts with a prediction task and chronological evaluation.
 
 See the [project instructions](instruction.md) for learning principles and the
 [initialization plan](docs/initialization.md) for readiness decisions.

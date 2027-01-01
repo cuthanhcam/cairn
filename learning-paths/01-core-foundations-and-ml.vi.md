@@ -23,14 +23,28 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 6. [01.05 Quy tắc dây chuyền và vi phân tự động](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.vi.md). Xây và kiểm tra lượt lan truyền ngược khi nhiều phép tính dùng chung đầu vào.
 
-Tiếp theo là `01.06 Xác suất và các phân phối`, sau đó là `01.07 Định lý Bayes`. Xem [kế hoạch domain 01](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) để biết phần cần học trước hồi quy. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02.
+7. [01.06 Xác suất và các phân phối](../domains/01-math-foundations/06-probability-and-distributions/README.vi.md). So sánh xác suất và các moment của phân phối nhị thức với mô phỏng lặp lại.
+
+8. [01.07 Định lý Bayes](../domains/01-math-foundations/07-bayes-theorem/README.vi.md). Tính xác suất hậu nghiệm từ tỷ lệ báo cờ của cảm biến và tỷ lệ lỗi của quần thể.
+
+9. [01.15 Thống kê cho machine learning](../domains/01-math-foundations/15-statistics-for-ml/README.vi.md). So sánh độ rộng và độ bao phủ của khoảng tin cậy với mô hình lấy mẫu đã biết.
+
+10. [01.17 Hệ phương trình tuyến tính và bình phương tối thiểu](../domains/01-math-foundations/17-linear-systems/README.vi.md). Khớp đường thẳng bằng phép khử và kiểm tra phần dư trực giao với cả hai cột thiết kế.
+
+11. [01.08 Tối ưu hóa bằng gradient descent](../domains/01-math-foundations/08-optimization/README.vi.md). Đối chiếu các bước lặp với nghiệm trực tiếp và kiểm chứng đổi thang đo làm thay đổi learning rate ổn định thế nào.
+
+12. [02.01 Machine learning là gì](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.vi.md). Khớp baseline hằng số rồi đo sai số trên các tác vụ đến sau.
+
+13. [02.02 Hồi quy tuyến tính](../domains/02-ml-fundamentals/02-linear-regression/README.vi.md). Khớp đường thẳng trên cùng tập train, kiểm tra bằng thư viện và đối chiếu hai mô hình trên tập giữ lại.
+
+Tiếp theo là `02.03 Hồi quy logistic`. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
 
 ## Checkpoint toán
 
-Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.vi.md#checkpoint-toán). Chuẩn bị một phép suy dẫn, một phép kiểm tra số và một mô phỏng giải thích biến thiên do lấy mẫu.
+Hoàn thành [checkpoint của domain 01](../domains/01-math-foundations/README.vi.md#checkpoint-toán). Chuẩn bị một phép suy dẫn, một phép kiểm tra số và các mô phỏng giải thích biến thiên do lấy mẫu và độ bao phủ của khoảng tin cậy.
 
 ## Checkpoint ML cổ điển
 
-1. Triển khai một baseline hồi quy rồi đối chiếu với thư viện trên cùng đầu vào.
+1. Khớp baseline hằng số và mô hình hồi quy. Kiểm tra hệ số hồi quy bằng thư viện trên cùng tập train.
 2. Giải thích cách chia dữ liệu và chọn chỉ số. Báo cáo lỗi trên dữ liệu giữ lại, rồi giải thích phép đánh giá cho phép kết luận gì về khả năng khái quát và độ bất định.
 3. Lưu phần đối chiếu có thể chạy lại, kiểm thử và tóm tắt đánh giá dưới dạng [bằng chứng học tập](../progress/README.md).

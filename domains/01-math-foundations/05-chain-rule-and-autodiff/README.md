@@ -42,4 +42,4 @@ Use the [forward and backward trace](outputs/backward-trace.md) once you have ca
 2. Change `y` from `3` to `-1`, predict the new output and gradients, then run the example. Explain the result.
 3. Compare reverse-mode derivatives with central differences at a nonzero point. Explain why floating-point results should be compared with a tolerance.
 
-The next planned lesson is `01.06 Probability and distributions`.
+Continue with [01.06 Probability and distributions](../06-probability-and-distributions/README.md).

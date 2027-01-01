@@ -21,25 +21,27 @@ Xây nền toán để giải thích, triển khai và đánh giá các phương
 | 01.03 | [Phép biến đổi ma trận](03-matrix-transformations/README.vi.md) | Ghép các phép biến đổi và giải thích diện tích, hướng cùng vector riêng. |
 | 01.04 | [Giải tích cho machine learning](04-calculus-for-ml/README.vi.md) | Suy dẫn và kiểm tra gradient hồi quy, rồi kiểm chứng ảnh hưởng của kích thước bước. |
 | 01.05 | [Quy tắc dây chuyền và vi phân tự động](05-chain-rule-and-autodiff/README.vi.md) | Theo dõi các đường gradient dùng chung và triển khai lượt lan truyền ngược vô hướng. |
+| 01.06 | [Xác suất và các phân phối](06-probability-and-distributions/README.vi.md) | Suy dẫn phân phối nhị thức và giải thích biến thiên do lấy mẫu bằng mô phỏng lặp lại. |
+| 01.07 | [Định lý Bayes](07-bayes-theorem/README.vi.md) | Suy dẫn xác suất hậu nghiệm và kiểm chứng ảnh hưởng của tỷ lệ nền. |
+| 01.08 | [Tối ưu hóa bằng gradient descent](08-optimization/README.vi.md) | Đối chiếu nghiệm lặp với nghiệm trực tiếp và giải thích đổi thang đo ảnh hưởng đến kích thước bước thế nào. |
+| 01.15 | [Thống kê cho machine learning](15-statistics-for-ml/README.vi.md) | Đo biến thiên mẫu và giải thích độ bao phủ của khoảng tin cậy cho trung bình. |
+| 01.17 | [Hệ phương trình tuyến tính và bình phương tối thiểu](17-linear-systems/README.vi.md) | Khớp đường thẳng bằng phép khử và kiểm tra phần dư trực giao với các cột thiết kế. |
 
 Bắt đầu sau khi xác minh [môi trường phát triển](../00-setup-and-tooling/01-dev-environment/README.vi.md).
 
 ## Các bài dự kiến cho lộ trình đầu tiên
 
-Bảng ghi thứ tự học đề xuất. Mã bài giữ nguyên khi thứ tự học thay đổi.
+Theo [lộ trình học đầu tiên](../../learning-paths/01-core-foundations-and-ml.vi.md) để chuyển sang ML cổ điển. Bổ sung những chủ đề nền tảng dưới đây khi lab cần. Mã bài giữ nguyên khi thứ tự học thay đổi.
 
 | Khi nào | Mã bài và chủ đề | Năng lực cần đạt |
 | --- | --- | --- |
-| Tiếp theo | 01.06 Xác suất và các phân phối | Tính xác suất của một phân phối rời rạc rồi so sánh kết quả mô phỏng nhiều lần với kỳ vọng và độ biến thiên lý thuyết. |
-| Sau 01.06 | 01.07 Định lý Bayes | Tính xác suất có điều kiện và giải thích ảnh hưởng của tỷ lệ nền đến xác suất hậu nghiệm. |
-| Trước lần đánh giá hồi quy đầu tiên | 01.15 Thống kê cho ML | Dùng biến thiên do lấy mẫu và độ bất định để giải thích có thể kết luận gì từ một ước lượng. |
-| Trước khi triển khai hoặc so sánh các cách giải hồi quy | 01.17 Hệ phương trình tuyến tính, 01.08 Tối ưu hóa | Liên hệ bình phương tối thiểu với phép chiếu, rồi so sánh nghiệm hoặc các bước cập nhật gradient trên một bài toán nhỏ. |
 | Khi lab sau cần | 01.16 Phương pháp lấy mẫu, 01.13 Ổn định số, 01.09 Lý thuyết thông tin, 01.10 Giảm chiều, 01.11 Phân rã giá trị kỳ dị | Mở rộng kiến thức nền với phương pháp Monte Carlo, chẩn đoán sai số số học, diễn giải cross-entropy hoặc giải thích PCA và xấp xỉ hạng thấp. |
 
 ## Checkpoint toán
 
 1. Suy dẫn phép chiếu trực giao cho một cặp vector mới và kiểm tra phần dư vuông góc với hướng chiếu.
-2. Suy dẫn gradient của bài toán hồi quy, kiểm tra bằng tính toán số tại bộ tham số mới và giải thích tác động của kích thước bước.
+2. Suy dẫn gradient của bài toán hồi quy, kiểm tra bằng tính toán số tại bộ tham số mới và đối chiếu nghiệm lặp với nghiệm trực tiếp. Giải thích tác động của kích thước bước khi đổi thang đo đặc trưng.
 3. So sánh các mẫu lặp lại từ một mô hình xác suất rời rạc với kỳ vọng lý thuyết. Ghi lại giả định, cỡ mẫu, seed và mức biến thiên quan sát được.
+4. So sánh độ rộng và độ bao phủ của khoảng tin cậy với hai cỡ mẫu. Giải thích tỷ lệ bao phủ mô tả điều gì.
 
 Ghi lại phép suy dẫn và kết quả kiểm tra dưới dạng [bằng chứng học tập](../../progress/README.md). [Checkpoint ML cổ điển](../../learning-paths/01-core-foundations-and-ml.vi.md#checkpoint-ml-cổ-điển) áp dụng các nền tảng này vào đánh giá trên dữ liệu giữ lại.
