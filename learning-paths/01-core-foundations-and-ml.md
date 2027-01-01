@@ -23,7 +23,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 6. [01.05 Chain rule and automatic differentiation](../domains/01-math-foundations/05-chain-rule-and-autodiff/README.md). Build and check a backward pass for a shared computation.
 
-Next is `01.06 Probability and distributions`, followed by `01.07 Bayes' theorem`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
+7. [01.06 Probability and distributions](../domains/01-math-foundations/06-probability-and-distributions/README.md). Compare exact binomial probabilities and moments with repeated simulation.
+
+Next is `01.07 Bayes' theorem`. See the [domain 01 plan](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) for the remaining work before regression. Use domain 20 for small data checks alongside the first domain 02 labs.
 
 ## Mathematics checkpoint
 

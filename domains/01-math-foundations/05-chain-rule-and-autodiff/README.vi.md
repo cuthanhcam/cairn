@@ -36,4 +36,4 @@ Sau khi tính tay gradient, đối chiếu với [bảng lan truyền xuôi và 
 2. Đổi `y` từ `3` thành `-1`, dự đoán đầu ra và gradient mới rồi chạy kiểm tra. Giải thích kết quả.
 3. So sánh đạo hàm chế độ ngược với sai phân trung tâm tại một điểm khác không. Giải thích vì sao cần dùng ngưỡng sai số khi so sánh số dấu phẩy động.
 
-Bài tiếp theo dự kiến là `01.06 Xác suất và các phân phối`.
+Tiếp tục với [01.06 Xác suất và các phân phối](../06-probability-and-distributions/README.vi.md).
