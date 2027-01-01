@@ -33,7 +33,9 @@ Use the [roadmap](../ROADMAP.md#first-learning-path) for dependencies and checkp
 
 11. [01.08 Optimization with gradient descent](../domains/01-math-foundations/08-optimization/README.md). Compare repeated updates against the direct fit and verify how feature rescaling changes the stable learning rate.
 
-Next is `02.01 What is machine learning`. Frame a prediction task, a baseline, and a held-out split. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
+12. [02.01 What is machine learning](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.md). Fit a constant baseline and score it on later jobs.
+
+Next is `02.02 Linear regression`. Use domain 20 for small data checks alongside the first domain 02 labs, and bring in [additional math topics](../domains/01-math-foundations/README.md#planned-lessons-for-the-first-path) as needed.
 
 ## Mathematics checkpoint
 

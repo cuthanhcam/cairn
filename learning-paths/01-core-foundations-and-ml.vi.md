@@ -33,7 +33,9 @@ Dùng [roadmap](../ROADMAP.vi.md#lộ-trình-học-đầu-tiên) để xem quan 
 
 11. [01.08 Tối ưu hóa bằng gradient descent](../domains/01-math-foundations/08-optimization/README.vi.md). Đối chiếu các bước lặp với nghiệm trực tiếp và kiểm chứng đổi thang đo làm thay đổi learning rate ổn định thế nào.
 
-Tiếp theo là `02.01 Machine learning là gì`. Xác định bài toán dự đoán, baseline và cách chia tập giữ lại. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
+12. [02.01 Machine learning là gì](../domains/02-ml-fundamentals/01-what-is-machine-learning/README.vi.md). Khớp baseline hằng số rồi đo sai số trên các tác vụ đến sau.
+
+Tiếp theo là `02.02 Hồi quy tuyến tính`. Dùng domain 20 cho các bài kiểm tra dữ liệu nhỏ song song với những lab đầu tiên của domain 02, và bổ sung [các chủ đề Toán](../domains/01-math-foundations/README.vi.md#các-bài-dự-kiến-cho-lộ-trình-đầu-tiên) khi cần.
 
 ## Checkpoint toán
 

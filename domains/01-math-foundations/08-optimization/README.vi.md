@@ -40,4 +40,4 @@ Xem [bảng đối chiếu tối ưu hóa](outputs/descent-comparison.md). Mọi
 2. Ghi mất mát ban đầu, sau một bước và ở cuối phiên cho cả hai thang đo với tốc độ `0.2`. Giải thích vì sao phiên đổi thang phân kỳ dù vẫn biểu diễn được cùng tập đường thẳng.
 3. Chạy bài toán đã đổi thang với tốc độ `0.005`. Quy hệ số góc về đơn vị gốc rồi so với nghiệm ở 01.17.
 
-Theo [lộ trình đầu tiên](../../../learning-paths/01-core-foundations-and-ml.vi.md) để chuyển sang phần ML cổ điển.
+Tiếp tục với [02.01 Machine learning là gì](../../02-ml-fundamentals/01-what-is-machine-learning/README.vi.md) để xây baseline và đánh giá các quan sát đến sau.

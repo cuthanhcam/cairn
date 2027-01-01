@@ -48,4 +48,4 @@ See the [optimization trace](outputs/descent-comparison.md). All runs read the [
 2. Record initial, first-step, and final losses from both feature scales at rate `0.2`. Explain why the rescaled run diverges even though it can represent the same lines.
 3. Run the rescaled problem at rate `0.005`. Convert its slope back to the original units and compare it with the fit from 01.17.
 
-Continue in the [first learning path](../../../learning-paths/01-core-foundations-and-ml.md) to the first classical ML work.
+Continue with [02.01 What is machine learning](../../02-ml-fundamentals/01-what-is-machine-learning/README.md) to build a baseline and evaluate later observations.
